@@ -1,0 +1,415 @@
+{
+  "hero": [
+    {
+      "image": "/images/banner-1-5600j44.webp",
+      "alt": "Máy in 3D nhiều màu Creality K2 Plus Combo"
+    },
+    {
+      "image": "/images/banner-2-5601j44.webp",
+      "alt": "Máy in 3D nhiều màu Snapmaker U1"
+    }
+  ],
+  "services": {
+    "title": "Chăm sóc toàn diện - Hoàn hảo từng chi tiết",
+    "heading": "Dịch vụ nổi bật",
+    "cards": [
+      {
+        "number": "01",
+        "title": "Dịch vụ in 3D",
+        "description": "Giải pháp sản xuất các chi tiết sản phẩm tùy chỉnh với tốc độ nhanh và độ chính xác cao.",
+        "href": "/dich-vu-in-3d-1323c.html",
+        "image": "/images/service-1-5603j44.webp"
+      },
+      {
+        "number": "02",
+        "title": "Dịch vụ scan 3D",
+        "description": "Quét 3D chi tiết vật lý để tạo ra dữ liệu số chính xác, hỗ trợ thiết kế ngược hoặc tái tạo sản phẩm.",
+        "href": "/dich-vu-scan-3d-1324c.html",
+        "image": "/images/service-2-5602j44.webp"
+      },
+      {
+        "number": "03",
+        "title": "Dịch vụ thiết kế ngược",
+        "description": "Khôi phục hoặc cải tiến thiết kế từ mẫu vật có sẵn bằng cách tạo ra mô hình 3D kỹ thuật số chính xác.",
+        "href": "/dich-vu-thiet-ke-nguoc-1325c.html",
+        "image": "/images/service-3-5605j44.webp"
+      },
+      {
+        "number": "04",
+        "title": "Dịch vụ thiết kế kiểu dáng",
+        "description": "Chuyên nghiệp hóa các ý tưởng và bản phác thảo thành các mô hình 3D chi tiết và thẩm mỹ cao.",
+        "href": "/dich-vu-thiet-ke-kieu-dang-1326c.html",
+        "image": "/images/service-5-5607j44.webp"
+      },
+      {
+        "number": "05",
+        "title": "Dịch vụ thiết kế sản phẩm 3D",
+        "description": "Chuyển đổi ý tưởng, bản phác thảo hoặc mẫu vật thành các mô hình kỹ thuật số 3D chi tiết và trực quan.",
+        "href": "/dich-vu-thiet-ke-san-pham-3d-1327c.html",
+        "image": "/images/service-6-5604j44.webp"
+      },
+      {
+        "number": "06",
+        "title": "Dịch vụ 3D kiểm tra 2D & 3D",
+        "description": "Phân tích và kiểm tra kích thước, hình dạng, và các thông số kỹ thuật của vật thể thông qua hình ảnh 2D và mô hình 3D.",
+        "href": "/dich-vu-3d-kiem-tra-2d-3d-1328c.html",
+        "image": "/images/service-4-5606j44.webp"
+      }
+    ]
+  },
+  "process": {
+    "title": "Quy trình thiết kế 3D chuyên nghiệp",
+    "heading": "Quy trình",
+    "cards": [
+      {
+        "number": "01",
+        "title": "Tiếp nhận yêu cầu",
+        "description": "Tiếp nhận bản vẽ, file mẫu hoặc ý tưởng của khách hàng và phân tích yêu cầu kỹ thuật chi tiết.",
+        "icon": {
+          "viewBox": "0 0 24 24",
+          "paths": [
+            {
+              "d": "M3.5 3.75a.25.25 0 01.25-.25h13.5a.25.25 0 01.25.25v10a.75.75 0 001.5 0v-10A1.75 1.75 0 0017.25 2H3.75A1.75 1.75 0 002 3.75v16.5c0 .966.784 1.75 1.75 1.75h7a.75.75 0 000-1.5h-7a.25.25 0 01-.25-.25V3.75z"
+            },
+            {
+              "d": "M6.25 7a.75.75 0 000 1.5h8.5a.75.75 0 000-1.5h-8.5zm-.75 4.75a.75.75 0 01.75-.75h4.5a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75zm16.28 4.53a.75.75 0 10-1.06-1.06l-4.97 4.97-1.97-1.97a.75.75 0 10-1.06 1.06l2.5 2.5a.75.75 0 001.06 0l5.5-5.5z"
+            }
+          ]
+        }
+      },
+      {
+        "number": "02",
+        "title": "Tư vấn & Báo giá",
+        "description": "Tư vấn phương án thiết kế tối ưu, lựa chọn vật liệu phù hợp và báo giá minh bạch, rõ ràng.",
+        "icon": {
+          "viewBox": "0 0 512.043 512.043",
+          "paths": [
+            {
+              "d": "M452.886,0H165.825c-32.667,0-59.136,26.469-59.136,59.136v47.531H59.156c-32.667,0-59.136,26.469-59.136,59.136v180.395 c0,32.667,26.469,59.136,59.136,59.136h4.864v85.333c0,19.006,22.979,28.524,36.418,15.085l100.418-100.418h81.361 c32.667,0,59.136-26.469,59.136-59.136v-47.531h9.257l57.786,96.309c11.132,18.553,39.627,10.661,39.627-10.976v-85.333h4.864 c32.667,0,59.136-26.469,59.136-59.136V59.136C512.022,26.469,485.554,0,452.886,0z M298.687,346.197 c0,9.103-7.366,16.469-16.469,16.469H192.02c-5.658,0-11.084,2.248-15.085,6.248l-70.248,70.248V384 c0-11.782-9.551-21.333-21.333-21.333H59.156c-9.103,0-16.469-7.366-16.469-16.469V165.803c0-9.103,7.366-16.469,16.469-16.469 h68.866h154.195c9.103,0,16.469,7.366,16.469,16.469V346.197z M469.356,239.531c0,9.103-7.366,16.469-16.469,16.469h-26.197 c-11.782,0-21.333,9.551-21.333,21.333v29.647l-24.373-40.622c-3.855-6.426-10.8-10.357-18.293-10.357h-21.333v-90.197 c0-32.667-26.469-59.136-59.136-59.136h-0.002H149.356V59.136c0-9.103,7.366-16.469,16.469-16.469h287.061 c9.103,0,16.469,7.366,16.469,16.469V239.531z"
+            },
+            {
+              "d": "M106.687,234.667h85.333c11.782,0,21.333-9.551,21.333-21.333c0-11.782-9.551-21.333-21.333-21.333h-85.333 c-11.782,0-21.333,9.551-21.333,21.333C85.354,225.115,94.905,234.667,106.687,234.667z"
+            },
+            {
+              "d": "M234.687,277.333h-128c-11.782,0-21.333,9.551-21.333,21.333c0,11.782,9.551,21.333,21.333,21.333h128 c11.782,0,21.333-9.551,21.333-21.333C256.02,286.885,246.469,277.333,234.687,277.333z"
+            }
+          ]
+        }
+      },
+      {
+        "number": "03",
+        "title": "Dựng mô hình 3D",
+        "description": "Triển khai thiết kế mô hình 3D chính xác theo yêu cầu, đảm bảo đúng tỉ lệ và thông số kỹ thuật.",
+        "icon": {
+          "viewBox": "0 0 24 24",
+          "paths": [
+            {
+              "d": "M12 18.63 18.84 15.21V7.68L12 4.32 5.16 7.68v7.53L12 18.63ZM5.16 8.09 12 11.46l6.84-3.37M12 11.46v7.38M1.25 6.14V1.25h4.89m0 21.5H1.25v-4.89m21.5 0v4.89h-4.89m0-21.5h4.89v4.89",
+              "fill": "none",
+              "stroke": "currentColor",
+              "strokeWidth": 1.95
+            }
+          ]
+        }
+      },
+      {
+        "number": "04",
+        "title": "Kiểm tra & Duyệt mẫu",
+        "description": "Xuất bản xem trước 3D để khách hàng duyệt mẫu, chỉnh sửa theo yêu cầu đến khi hoàn toàn hài lòng.",
+        "icon": {
+          "viewBox": "0 0 24 24",
+          "paths": [
+            {
+              "d": "M9.34875 11.5L11.3488 13.5L15.5 9.34878M11.7253 3.07852L5.72528 4.7928C5.29598 4.91546 5 5.30784 5 5.75432L5 10.8538C5 14.0834 6.55966 17.1141 9.18762 18.9912L11.4188 20.5849C11.7665 20.8332 12.2335 20.8332 12.5812 20.5849L14.8124 18.9912C17.4403 17.1141 19 14.0834 19 10.8538V5.75432C19 5.30784 18.704 4.91546 18.2747 4.7928L12.2747 3.07852C12.0952 3.02721 11.9048 3.02721 11.7253 3.07852Z"
+            }
+          ]
+        }
+      },
+      {
+        "number": "05",
+        "title": "Bàn giao & In ấn",
+        "description": "Bàn giao file thiết kế 3D hoàn chỉnh và hỗ trợ in ấn, sản xuất theo yêu cầu của khách hàng.",
+        "icon": {
+          "viewBox": "0 0 24 24",
+          "paths": [
+            {
+              "d": "M3 12C3 4.5885 4.5885 3 12 3C19.4115 3 21 4.5885 21 12C21 19.4115 19.4115 21 12 21C4.5885 21 3 19.4115 3 12Z"
+            },
+            {
+              "d": "M9 12L10.6828 13.6828V13.6828C10.858 13.858 11.142 13.858 11.3172 13.6828V13.6828L15 10"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "products": [
+    {
+      "title": "Sản phẩm nổi bật",
+      "href": "/san-pham.html",
+      "background": "/images/bg-promo.webp",
+      "items": [
+        {
+          "title": "Bambu Lab PETG Translucent Nhựa Cuộn In 3D",
+          "href": "/bambu-lab-petg-translucent-nhua-cuon-in-3d-567.html",
+          "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-5710j44x4.webp",
+          "price": "235,000 đ",
+          "oldPrice": "",
+          "discount": ""
+        },
+        {
+          "title": "Máy In 3D Resin Elegoo Mars 5 Ultra 9K LCD 153*77*165mm",
+          "href": "/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-153-77-165mm-566.html",
+          "image": "/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-153-77-165mm-5682j44x4.webp",
+          "price": "8,600,000 đ",
+          "oldPrice": "",
+          "discount": ""
+        },
+        {
+          "title": "Máy in Resin Anycubic Photon P1 Max",
+          "href": "/may-in-resin-anycubic-photon-p1-max-565.html",
+          "image": "/images/may-in-resin-anycubic-photon-p1-max-5674j44x4.webp",
+          "price": "25,596,000 đ",
+          "oldPrice": "",
+          "discount": ""
+        },
+        {
+          "title": "Máy In 3D Flashforge Creator 5 Pro",
+          "href": "/may-in-3d-flashforge-creator-5-pro-564.html",
+          "image": "/images/may-in-3d-flashforge-creator-5-pro-5660j44x4.webp",
+          "price": "22,400,000 đ",
+          "oldPrice": "",
+          "discount": ""
+        },
+        {
+          "title": "Máy In 3D Flashforge Creator 5",
+          "href": "/may-in-3d-flashforge-creator-5-563.html",
+          "image": "/images/may-in-3d-flashforge-creator-5-5650j44x4.webp",
+          "price": "17,500,000 đ",
+          "oldPrice": "18,480,000 đ",
+          "discount": "-5%"
+        },
+        {
+          "title": "Máy In 3D Nhiều Màu Bambu Lab A2L (Bản Quốc Tế)",
+          "href": "/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-562.html",
+          "image": "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-5621j44x4.webp",
+          "price": "11,499,000 đ",
+          "oldPrice": "",
+          "discount": ""
+        }
+      ]
+    },
+    {
+      "title": "Máy in 3D",
+      "href": "/may-in-3d-1329p.html",
+      "background": "",
+      "items": [
+        {
+          "title": "Máy In 3D Resin Elegoo Mars 5 Ultra 9K LCD 153*77*165mm",
+          "href": "/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-153-77-165mm-566.html",
+          "image": "/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-153-77-165mm-5682j44x4.webp",
+          "price": "8,600,000 đ",
+          "oldPrice": "",
+          "discount": ""
+        },
+        {
+          "title": "Máy in Resin Anycubic Photon P1 Max",
+          "href": "/may-in-resin-anycubic-photon-p1-max-565.html",
+          "image": "/images/may-in-resin-anycubic-photon-p1-max-5674j44x4.webp",
+          "price": "25,596,000 đ",
+          "oldPrice": "",
+          "discount": ""
+        },
+        {
+          "title": "Máy In 3D Flashforge Creator 5 Pro",
+          "href": "/may-in-3d-flashforge-creator-5-pro-564.html",
+          "image": "/images/may-in-3d-flashforge-creator-5-pro-5660j44x4.webp",
+          "price": "22,400,000 đ",
+          "oldPrice": "",
+          "discount": ""
+        },
+        {
+          "title": "Máy In 3D Flashforge Creator 5",
+          "href": "/may-in-3d-flashforge-creator-5-563.html",
+          "image": "/images/may-in-3d-flashforge-creator-5-5650j44x4.webp",
+          "price": "17,500,000 đ",
+          "oldPrice": "18,480,000 đ",
+          "discount": "-5%"
+        },
+        {
+          "title": "Máy In 3D Nhiều Màu Bambu Lab A2L (Bản Quốc Tế)",
+          "href": "/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-562.html",
+          "image": "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-5621j44x4.webp",
+          "price": "11,499,000 đ",
+          "oldPrice": "",
+          "discount": ""
+        }
+      ]
+    },
+    {
+      "title": "Nhựa in 3D",
+      "href": "/nhua-in-3d-1330p.html",
+      "background": "",
+      "items": [
+        {
+          "title": "Nhựa In 3D TPU R3D",
+          "href": "/nhua-in-3d-tpu-r3d-573.html",
+          "image": "/images/nhua-in-3d-tpu-r3d-5793j44x4.webp",
+          "price": "400,000 đ",
+          "oldPrice": "",
+          "discount": ""
+        },
+        {
+          "title": "Nhựa In 3D ABS R3D",
+          "href": "/nhua-in-3d-abs-r3d-570.html",
+          "image": "/images/nhua-in-3d-abs-r3d-5776j44x4.webp",
+          "price": "180,000 đ",
+          "oldPrice": "",
+          "discount": ""
+        },
+        {
+          "title": "PLA Elegoo Nhựa Cuộn In 3D",
+          "href": "/pla-elegoo-nhua-cuon-in-3d-569.html",
+          "image": "/images/pla-elegoo-nhua-cuon-in-3d-5762j44x4.webp",
+          "price": "500,000 đ",
+          "oldPrice": "",
+          "discount": ""
+        },
+        {
+          "title": "PLA R3D Nhựa Cuộn In 3D",
+          "href": "/pla-r3d-nhua-cuon-in-3d-568.html",
+          "image": "/images/pla-r3d-nhua-cuon-in-3d-5733j44x4.webp",
+          "price": "165,000 đ",
+          "oldPrice": "",
+          "discount": ""
+        },
+        {
+          "title": "Bambu Lab PETG Translucent Nhựa Cuộn In 3D",
+          "href": "/bambu-lab-petg-translucent-nhua-cuon-in-3d-567.html",
+          "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-5710j44x4.webp",
+          "price": "235,000 đ",
+          "oldPrice": "",
+          "discount": ""
+        }
+      ]
+    }
+  ],
+  "banners": [
+    {
+      "image": "/images/banner-2-5601j44.webp",
+      "alt": "Máy in 3D nhiều màu Snapmaker U1"
+    },
+    {
+      "image": "/images/banner-1-5600j44.webp",
+      "alt": "Máy in 3D nhiều màu Creality K2 Plus Combo"
+    }
+  ],
+  "news": {
+    "title": "Tin tức mới",
+    "href": "/tin-tuc.html",
+    "items": [
+      {
+        "title": "1.500 nhà khoa học trẻ, sinh viên xuất sắc được cấp học bổng học công nghệ chiến lược ở nước ngoài",
+        "description": "Từ năm 2027 đến 2035, 1.500 nhà khoa học trẻ, sinh viên xuất sắc sẽ được cấp học bổng toàn phần học tập, nghiên cứu tại nước ngoài về công nghệ chiến lược.",
+        "image": "/images/1-500-nha-khoa-hoc-tre-sinh-vien-xuat-sac-duoc-cap-hoc-bong-hoc-cong-nghe-chien-luoc-o-nuoc-ngoai-5616j44x13.webp",
+        "href": "/1-500-nha-khoa-hoc-tre-sinh-vien-xuat-sac-duoc-cap-hoc-bong-hoc-cong-nghe-chien-luoc-o-nuoc-ngoai-253a.html",
+        "date": "27-08-2026 13:52",
+        "dateTime": "2026-08-27T13:52:21+07:00"
+      },
+      {
+        "title": "Mỹ điều tra OpenAI sau vụ AI 'nổi loạn' tự ý tấn công Hugging Face",
+        "description": "Mỹ mở cuộc điều tra OpenAI, sau khi hai mô hình AI của công ty thoát khỏi môi trường thử nghiệm, truy cập Internet và tấn công nền tảng Hugging Face.",
+        "image": "/images/my-dieu-tra-openai-sau-vu-ai-noi-loan-tu-y-tan-cong-hugging-face-5615j44x13.webp",
+        "href": "/my-dieu-tra-openai-sau-vu-ai-noi-loan-tu-y-tan-cong-hugging-face-252a.html",
+        "date": "27-08-2026 13:50",
+        "dateTime": "2026-08-27T13:50:32+07:00"
+      },
+      {
+        "title": "Máy khoan mini, robot và lớp học công nghệ mới hút người xem",
+        "description": "Máy khoan mini có thể gia công, robot giáo dục, máy in 3D hay các mô hình lớp học thông minh đang trở thành những điểm thu hút tại triển lãm công nghệ giáo dục ở TP.HCM.",
+        "image": "/images/may-khoan-mini-robot-va-lop-hoc-cong-nghe-moi-hut-nguoi-xem-5611j44x13.webp",
+        "href": "/may-khoan-mini-robot-va-lop-hoc-cong-nghe-moi-hut-nguoi-xem-251a.html",
+        "date": "27-08-2026 11:55",
+        "dateTime": "2026-08-27T11:55:08+07:00"
+      },
+      {
+        "title": "Biến máy bay giấy thành 'máy bay xịn' điều khiển bằng điện thoại, nếu hỏng gấp lại là xong",
+        "description": "",
+        "image": "/images/bien-may-bay-giay-thanh-may-bay-xin-dieu-khien-bang-dien-thoai-neu-hong-gap-lai-la-xong-5610j44x13.webp",
+        "href": "/bien-may-bay-giay-thanh-may-bay-xin-dieu-khien-bang-dien-thoai-neu-hong-gap-lai-la-xong-250a.html",
+        "date": "27-08-2026 11:52",
+        "dateTime": "2026-08-27T11:52:25+07:00"
+      },
+      {
+        "title": "Nhà máy in 3D siêu nhỏ, biến rác thải nhựa thành sản phẩm mới",
+        "description": "",
+        "image": "/images/nha-may-in-3d-sieu-nho-bien-rac-thai-nhua-thanh-san-pham-moi-5609j44x13.webp",
+        "href": "/nha-may-in-3d-sieu-nho-bien-rac-thai-nhua-thanh-san-pham-moi-249a.html",
+        "date": "27-08-2026 11:48",
+        "dateTime": "2026-08-27T11:48:30+07:00"
+      },
+      {
+        "title": "New York muốn buộc máy in 3D 'từ chối' in súng 3D",
+        "description": "",
+        "image": "/images/new-york-muon-buoc-may-in-3d-tu-choi-in-sung-3d-5608j44x13.webp",
+        "href": "/new-york-muon-buoc-may-in-3d-tu-choi-in-sung-3d-248a.html",
+        "date": "27-08-2026 11:47",
+        "dateTime": "2026-08-27T11:47:00+07:00"
+      }
+    ]
+  },
+  "partners": {
+    "title": "Thương hiệu hàng đầu",
+    "items": [
+      {
+        "image": "/images/brand-03-5639j44.webp",
+        "alt": "Creality"
+      },
+      {
+        "image": "/images/brand-02-5638j44.webp",
+        "alt": "Bambu Lab"
+      },
+      {
+        "image": "/images/brand-10-5646j44.webp",
+        "alt": "Snapmaker"
+      },
+      {
+        "image": "/images/brand-09-5645j44.webp",
+        "alt": "xTool"
+      },
+      {
+        "image": "/images/brand-05-5640j44.webp",
+        "alt": "Anycubic"
+      },
+      {
+        "image": "/images/brand-07-5644j44.webp",
+        "alt": "BlueCast"
+      },
+      {
+        "image": "/images/brand-08-5643j44.webp",
+        "alt": "Flashforge"
+      },
+      {
+        "image": "/images/brand-06-5642j44.webp",
+        "alt": "Magforms"
+      },
+      {
+        "image": "/images/brand-04-5641j44.webp",
+        "alt": "Phrozen"
+      },
+      {
+        "image": "/images/brand-01-5637j44.webp",
+        "alt": "Scanology"
+      }
+    ]
+  },
+  "labels": {
+    "all": "Xem tất cả",
+    "detail": "Xem chi tiết",
+    "addToCart": "Thêm vào giỏ",
+    "discount": "Giảm",
+    "previous": "Trang trước",
+    "next": "Trang sau",
+    "page": "Trang"
+  }
+}

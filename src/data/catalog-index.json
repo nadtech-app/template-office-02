@@ -1,0 +1,397 @@
+{
+  "cards": {
+    "/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-153-77-165mm-566.html": {
+      "href": "/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-153-77-165mm-566.html",
+      "title": "Máy In 3D Resin Elegoo Mars 5 Ultra 9K LCD 153*77*165mm",
+      "image": "/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-153-77-165mm-5682j44x4.webp",
+      "displayPrice": "8,600,000 đ",
+      "price": 8600000,
+      "oldPrice": "",
+      "discount": ""
+    },
+    "/may-in-resin-anycubic-photon-p1-max-565.html": {
+      "href": "/may-in-resin-anycubic-photon-p1-max-565.html",
+      "title": "Máy in Resin Anycubic Photon P1 Max",
+      "image": "/images/may-in-resin-anycubic-photon-p1-max-5674j44x4.webp",
+      "displayPrice": "25,596,000 đ",
+      "price": 25596000,
+      "oldPrice": "",
+      "discount": ""
+    },
+    "/may-in-3d-flashforge-creator-5-pro-564.html": {
+      "href": "/may-in-3d-flashforge-creator-5-pro-564.html",
+      "title": "Máy In 3D Flashforge Creator 5 Pro",
+      "image": "/images/may-in-3d-flashforge-creator-5-pro-5660j44x4.webp",
+      "displayPrice": "22,400,000 đ",
+      "price": 22400000,
+      "oldPrice": "",
+      "discount": ""
+    },
+    "/may-in-3d-flashforge-creator-5-563.html": {
+      "href": "/may-in-3d-flashforge-creator-5-563.html",
+      "title": "Máy In 3D Flashforge Creator 5",
+      "image": "/images/may-in-3d-flashforge-creator-5-5650j44x4.webp",
+      "displayPrice": "17,500,000 đ",
+      "price": 17500000,
+      "oldPrice": "18,480,000 đ",
+      "discount": ""
+    },
+    "/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-562.html": {
+      "href": "/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-562.html",
+      "title": "Máy In 3D Nhiều Màu Bambu Lab A2L (Bản Quốc Tế)",
+      "image": "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-5621j44x4.webp",
+      "displayPrice": "11,499,000 đ",
+      "price": 11499000,
+      "oldPrice": "",
+      "discount": ""
+    },
+    "/may-khac-laser-elegoo-phecda-574.html": {
+      "href": "/may-khac-laser-elegoo-phecda-574.html",
+      "title": "Máy Khắc Laser Elegoo Phecda",
+      "image": "/images/may-khac-laser-elegoo-phecda-5802j44x4.webp",
+      "displayPrice": "6,500,000 đ",
+      "price": 6500000,
+      "oldPrice": "",
+      "discount": ""
+    },
+    "/may-quet-3d-revopoint-pop-3-572.html": {
+      "href": "/may-quet-3d-revopoint-pop-3-572.html",
+      "title": "Máy Quét 3D Revopoint Pop 3",
+      "image": "/images/may-quet-3d-revopoint-pop-3-5788j44x4.webp",
+      "displayPrice": "3,500,000 đ",
+      "price": 3500000,
+      "oldPrice": "",
+      "discount": ""
+    },
+    "/may-quet-3d-revopoint-range-571.html": {
+      "href": "/may-quet-3d-revopoint-range-571.html",
+      "title": "Máy Quét 3D Revopoint Range",
+      "image": "/images/may-quet-3d-revopoint-range-5779j44x4.webp",
+      "displayPrice": "3,500,000 đ",
+      "price": 3500000,
+      "oldPrice": "",
+      "discount": ""
+    },
+    "/nhua-in-3d-tpu-r3d-573.html": {
+      "href": "/nhua-in-3d-tpu-r3d-573.html",
+      "title": "Nhựa In 3D TPU R3D",
+      "image": "/images/nhua-in-3d-tpu-r3d-5793j44x4.webp",
+      "displayPrice": "400,000 đ",
+      "price": 400000,
+      "oldPrice": "",
+      "discount": ""
+    },
+    "/nhua-in-3d-abs-r3d-570.html": {
+      "href": "/nhua-in-3d-abs-r3d-570.html",
+      "title": "Nhựa In 3D ABS R3D",
+      "image": "/images/nhua-in-3d-abs-r3d-5776j44x4.webp",
+      "displayPrice": "180,000 đ",
+      "price": 180000,
+      "oldPrice": "",
+      "discount": ""
+    },
+    "/pla-elegoo-nhua-cuon-in-3d-569.html": {
+      "href": "/pla-elegoo-nhua-cuon-in-3d-569.html",
+      "title": "PLA Elegoo Nhựa Cuộn In 3D",
+      "image": "/images/pla-elegoo-nhua-cuon-in-3d-5762j44x4.webp",
+      "displayPrice": "500,000 đ",
+      "price": 500000,
+      "oldPrice": "",
+      "discount": ""
+    },
+    "/pla-r3d-nhua-cuon-in-3d-568.html": {
+      "href": "/pla-r3d-nhua-cuon-in-3d-568.html",
+      "title": "PLA R3D Nhựa Cuộn In 3D",
+      "image": "/images/pla-r3d-nhua-cuon-in-3d-5733j44x4.webp",
+      "displayPrice": "165,000 đ",
+      "price": 165000,
+      "oldPrice": "",
+      "discount": ""
+    },
+    "/bambu-lab-petg-translucent-nhua-cuon-in-3d-567.html": {
+      "href": "/bambu-lab-petg-translucent-nhua-cuon-in-3d-567.html",
+      "title": "Bambu Lab PETG Translucent Nhựa Cuộn In 3D",
+      "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-5710j44x4.webp",
+      "displayPrice": "235,000 đ",
+      "price": 235000,
+      "oldPrice": "",
+      "discount": ""
+    }
+  },
+  "navigation": [
+    {
+      "label": "Máy in 3D",
+      "href": "/may-in-3d-1329p.html",
+      "children": [
+        {
+          "label": "Máy In 3D FDM",
+          "href": "/may-in-3d-fdm-1341p.html",
+          "children": []
+        },
+        {
+          "label": "Máy In 3D Resin",
+          "href": "/may-in-3d-resin-1342p.html",
+          "children": []
+        },
+        {
+          "label": "Máy In 3D Công Nghiệp",
+          "href": "/may-in-3d-cong-nghiep-1343p.html",
+          "children": []
+        },
+        {
+          "label": "Máy In 3D SLS",
+          "href": "/may-in-3d-sls-1344p.html",
+          "children": []
+        },
+        {
+          "label": "Máy sấy nhựa FDM",
+          "href": "/may-say-nhua-fdm-1345p.html",
+          "children": []
+        },
+        {
+          "label": "Máy Rửa Sấy UV",
+          "href": "/may-rua-say-uv-1346p.html",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Nhựa In 3D",
+      "href": "/nhua-in-3d-1330p.html",
+      "children": [
+        {
+          "label": "Nhựa In 3D Resin LCD-DLP",
+          "href": "/nhua-in-3d-resin-lcd-dlp-1347p.html",
+          "children": []
+        },
+        {
+          "label": "Nhựa In 3D PLA",
+          "href": "/nhua-in-3d-pla-1348p.html",
+          "children": []
+        },
+        {
+          "label": "Nhựa In 3D PETG",
+          "href": "/nhua-in-3d-petg-1349p.html",
+          "children": []
+        },
+        {
+          "label": "Nhựa In 3D ABS/ASA",
+          "href": "/nhua-in-3d-abs-asa-1350p.html",
+          "children": []
+        },
+        {
+          "label": "Nhựa In 3D TPU",
+          "href": "/nhua-in-3d-tpu-1351p.html",
+          "children": []
+        },
+        {
+          "label": "Nhựa In 3D PC",
+          "href": "/nhua-in-3d-pc-1352p.html",
+          "children": []
+        },
+        {
+          "label": "Nhựa In 3D PA/PET",
+          "href": "/nhua-in-3d-pa-pet-1353p.html",
+          "children": []
+        },
+        {
+          "label": "Nhựa In 3D PPS",
+          "href": "/nhua-in-3d-pps-1354p.html",
+          "children": []
+        },
+        {
+          "label": "Nhựa In 3D SUPPORT",
+          "href": "/nhua-in-3d-support-1355p.html",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Máy quét 3D",
+      "href": "/may-quet-3d-1331p.html",
+      "children": [
+        {
+          "label": "Máy Quét 3D Công Nghiệp",
+          "href": "/may-quet-3d-cong-nghiep-1356p.html",
+          "children": []
+        },
+        {
+          "label": "Máy Quét 3D Giá Rẻ",
+          "href": "/may-quet-3d-gia-re-1357p.html",
+          "children": []
+        },
+        {
+          "label": "Tracking 3D Scanner",
+          "href": "/tracking-3d-scanner-1358p.html",
+          "children": []
+        },
+        {
+          "label": "Hệ Thống Quét 3D Tự Động",
+          "href": "/he-thong-quet-3d-tu-dong-1359p.html",
+          "children": []
+        },
+        {
+          "label": "Phụ Kiện Máy Quét 3D",
+          "href": "/phu-kien-may-quet-3d-1360p.html",
+          "children": []
+        },
+        {
+          "label": "Phần Mềm Quét 3d",
+          "href": "/phan-mem-quet-3d-1361p.html",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Phụ Kiện Máy In 3D",
+      "href": "/phu-kien-may-in-3d-1332p.html",
+      "children": [
+        {
+          "label": "Bộ Dụng Cụ",
+          "href": "/bo-dung-cu-1362p.html",
+          "children": []
+        },
+        {
+          "label": "Đầu In 3D",
+          "href": "/dau-in-3d-1363p.html",
+          "children": []
+        },
+        {
+          "label": "Nâng Cấp Điện Từ",
+          "href": "/nang-cap-dien-tu-1364p.html",
+          "children": []
+        },
+        {
+          "label": "Nâng Cấp Độ Đùn",
+          "href": "/nang-cap-do-dun-1365p.html",
+          "children": []
+        },
+        {
+          "label": "Fep, Nfep=PFA , ACF",
+          "href": "/fep-nfep-pfa-acf-1366p.html",
+          "children": []
+        },
+        {
+          "label": "Màn Hình LCD",
+          "href": "/man-hinh-lcd-1367p.html",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Máy Cắt CNC",
+      "href": "/may-cat-cnc-1333p.html",
+      "children": []
+    },
+    {
+      "label": "Máy Cắt Laser",
+      "href": "/may-cat-laser-1334p.html",
+      "children": []
+    },
+    {
+      "label": "Máy khắc Laser",
+      "href": "/may-khac-laser-1335p.html",
+      "children": []
+    },
+    {
+      "label": "Máy Hàn",
+      "href": "/may-han-1336p.html",
+      "children": []
+    },
+    {
+      "label": "Phụ Kiện Máy Khắc Cắt Laser",
+      "href": "/phu-kien-may-khac-cat-laser-1337p.html",
+      "children": []
+    },
+    {
+      "label": "Máy in DTF",
+      "href": "/may-in-dtf-1338p.html",
+      "children": []
+    },
+    {
+      "label": "Máy In UV",
+      "href": "/may-in-uv-1339p.html",
+      "children": []
+    },
+    {
+      "label": "Dụng Cụ DIY",
+      "href": "/dung-cu-diy-1340p.html",
+      "children": []
+    }
+  ],
+  "banner": "/images/banner-1-5600j44.webp",
+  "priceRanges": [
+    {
+      "label": "Tất cả",
+      "from": 0,
+      "to": 0
+    },
+    {
+      "label": "Dưới 200k",
+      "from": 0,
+      "to": 200000
+    },
+    {
+      "label": "200k - 500k",
+      "from": 200000,
+      "to": 500000
+    },
+    {
+      "label": "500k - 1 triệu",
+      "from": 500000,
+      "to": 1000000
+    },
+    {
+      "label": "1 triệu - 2 triệu",
+      "from": 1000000,
+      "to": 2000000
+    },
+    {
+      "label": "2 triệu - 5 triệu",
+      "from": 2000000,
+      "to": 5000000
+    },
+    {
+      "label": "Trên 5 triệu",
+      "from": 5000000,
+      "to": 0
+    }
+  ],
+  "sortOptions": [
+    "Mới nhất",
+    "Giá: Tăng dần",
+    "Giá: Giảm dần",
+    "Tên sản phẩm: A đến Z",
+    "Tên sản phẩm: Z đến A"
+  ],
+  "filterOptions": [
+    "Giảm giá",
+    "Mới",
+    "HOT"
+  ],
+  "masterCards": [
+    "/may-khac-laser-elegoo-phecda-574.html",
+    "/nhua-in-3d-tpu-r3d-573.html",
+    "/may-quet-3d-revopoint-pop-3-572.html",
+    "/may-quet-3d-revopoint-range-571.html",
+    "/nhua-in-3d-abs-r3d-570.html",
+    "/pla-elegoo-nhua-cuon-in-3d-569.html",
+    "/pla-r3d-nhua-cuon-in-3d-568.html",
+    "/bambu-lab-petg-translucent-nhua-cuon-in-3d-567.html",
+    "/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-153-77-165mm-566.html",
+    "/may-in-resin-anycubic-photon-p1-max-565.html",
+    "/may-in-3d-flashforge-creator-5-pro-564.html",
+    "/may-in-3d-flashforge-creator-5-563.html",
+    "/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-562.html"
+  ],
+  "searchBreadcrumbs": [
+    {
+      "label": "Trang chủ",
+      "href": "/"
+    },
+    {
+      "label": "Tìm kiếm",
+      "href": "/search/"
+    }
+  ]
+}

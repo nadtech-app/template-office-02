@@ -1,0 +1,2617 @@
+{
+  "/bambu-lab-petg-translucent-nhua-cuon-in-3d-567.html": {
+    "kind": "detail",
+    "title": "Bambu Lab PETG Translucent Nhựa Cuộn In 3D",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      },
+      {
+        "label": "Nhựa In 3D PETG",
+        "href": "/nhua-in-3d-petg-1349p.html"
+      },
+      {
+        "label": "Bambu Lab PETG Translucent Nhựa Cuộn In 3D",
+        "href": "/bambu-lab-petg-translucent-nhua-cuon-in-3d-567.html"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Mã SP:",
+        "value": "SP0005"
+      },
+      {
+        "label": "Thương hiệu:",
+        "value": "Bambu Lab"
+      }
+    ],
+    "summary": "<ul>\n\t<li>Hiệu Ứng Bán Trong Suốt</li>\n\t<li>Độ Bền Vượt Trội</li>\n\t<li>In Ấn Dễ Dàng</li>\n\t<li>Hạn Chế Cong Vênh</li>\n</ul>",
+    "price": "235,000 đ",
+    "oldPrice": "0",
+    "discount": "0",
+    "gallery": [
+      "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-8-5710j44.webp",
+      "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-4-5709j44.webp",
+      "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-6-5708j44.webp",
+      "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-9-5707j44.webp",
+      "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-1-5706j44.webp",
+      "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-7-5705j44.webp",
+      "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-3-5704j44.webp",
+      "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-2-5703j44.webp",
+      "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-5-5702j44.webp"
+    ],
+    "options": [
+      {
+        "label": "Chọn màu",
+        "values": [
+          {
+            "id": "286",
+            "label": "Cam trong suốt",
+            "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-9-5707j44.webp"
+          },
+          {
+            "id": "287",
+            "label": "Hồng trong suốt",
+            "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-1-5706j44.webp"
+          },
+          {
+            "id": "288",
+            "label": "Nâu trong suốt",
+            "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-8-5710j44.webp"
+          },
+          {
+            "id": "289",
+            "label": "Tím trong suốt",
+            "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-7-5705j44.webp"
+          },
+          {
+            "id": "290",
+            "label": "Trong suốt",
+            "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-6-5708j44.webp"
+          },
+          {
+            "id": "291",
+            "label": "Xám trong suốt",
+            "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-5-5702j44.webp"
+          },
+          {
+            "id": "292",
+            "label": "Xanh dương nhạt trong suốt",
+            "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-4-5709j44.webp"
+          },
+          {
+            "id": "293",
+            "label": "Xanh ngọc trong suốt",
+            "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-3-5704j44.webp"
+          },
+          {
+            "id": "294",
+            "label": "Xanh ô liu trong suốt",
+            "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-2-5703j44.webp"
+          }
+        ]
+      },
+      {
+        "label": "Lựa chọn",
+        "values": [
+          {
+            "id": "284",
+            "label": "Có lõi",
+            "image": ""
+          },
+          {
+            "id": "285",
+            "label": "Không lõi",
+            "image": ""
+          }
+        ]
+      }
+    ],
+    "choices": [
+      {
+        "ids": [
+          "290",
+          "285"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-6-5708j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-6-5708j44.webp"
+        ],
+        "price": 235000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "290",
+          "284"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-6-5708j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-6-5708j44.webp"
+        ],
+        "price": 275000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "289",
+          "284"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-7-5705j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-7-5705j44.webp"
+        ],
+        "price": 275000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "289",
+          "285"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-7-5705j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-7-5705j44.webp"
+        ],
+        "price": 235000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "291",
+          "285"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-5-5702j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-5-5702j44.webp"
+        ],
+        "price": 235000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "291",
+          "284"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-5-5702j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-5-5702j44.webp"
+        ],
+        "price": 275000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "294",
+          "285"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-2-5703j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-2-5703j44.webp"
+        ],
+        "price": 235000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "294",
+          "284"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-2-5703j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-2-5703j44.webp"
+        ],
+        "price": 275000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "293",
+          "284"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-3-5704j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-3-5704j44.webp"
+        ],
+        "price": 275000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "293",
+          "285"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-3-5704j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-3-5704j44.webp"
+        ],
+        "price": 235000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "292",
+          "285"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-4-5709j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-4-5709j44.webp"
+        ],
+        "price": 235000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "292",
+          "284"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-4-5709j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-4-5709j44.webp"
+        ],
+        "price": 275000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "288",
+          "285"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-8-5710j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-8-5710j44.webp"
+        ],
+        "price": 235000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "288",
+          "284"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-8-5710j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-8-5710j44.webp"
+        ],
+        "price": 275000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "287",
+          "284"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-1-5706j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-1-5706j44.webp"
+        ],
+        "price": 275000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "287",
+          "285"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-1-5706j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-1-5706j44.webp"
+        ],
+        "price": 235000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "286",
+          "285"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-9-5707j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-9-5707j44.webp"
+        ],
+        "price": 235000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "286",
+          "284"
+        ],
+        "image": "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-9-5707j44.webp",
+        "images": [
+          "/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-9-5707j44.webp"
+        ],
+        "price": 275000,
+        "oldPrice": 0,
+        "default": true
+      }
+    ],
+    "description": "<h3 class=\"article-body-title\">Mô tả chi tiết</h3>\n                    \n\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<h2 class=\"head-black\"><b>Bambu Lab PETG Translucent</b></h2>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<div>\n<p>Bambu PETG Translucent nổi bật với khả năng in ấn vượt trội, tạo nên sự khác biệt so với các loại nhựa PETG thông thường. Công thức vật liệu được tinh chỉnh đặc biệt giúp giảm thiểu các hiện tượng phổ biến như bám đầu phun, rò rỉ nhựa và vón cục trong quá trình in, mang đến trải nghiệm in ổn định và dễ dàng hơn so với PETG thông thường.</p>\n\n<p>Bên cạnh đó, sợi nhựa còn có khả năng chống nước, chống tia UV và chịu được sự thay đổi nhiệt độ, giúp trở thành lựa chọn lý tưởng cho các chi tiết và mô hình sử dụng ngoài trời.</p>\n</div>\n\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-1-1-5722j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n\n<div>\n<h2 class=\"head-black\"><b>Sáng Tạo Với Ánh Sáng, Bóng Đổ Và Dải Màu Đa Dạng</b></h2>\n\n<p>Bambu PETG Translucent mang đến 8 màu sắc sống động để bạn thỏa sức lựa chọn. Nâng tầm các bản in bằng cách kết hợp hài hòa nhiều màu sắc, đồng thời thử nghiệm với độ dày lớp in và số vòng thành khác nhau để tạo nên những hiệu ứng ánh sáng, chiều sâu và màu sắc độc đáo.</p>\n</div>\n\n<div class=\"row\">\n<div class=\"col-sm-6\">\n<div>\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-2-1-5725j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n</div>\n</div>\n\n<div class=\"col-sm-6\">\n<div>\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-3-1-5721j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n</div>\n</div>\n\n<div class=\"col-sm-6\">\n<div>\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-4-1-5720j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<div class=\"row\">\n<div class=\"col-sm-6\">\n<div>\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-5-1-5718j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n</div>\n</div>\n\n<div class=\"col-sm-6\">\n<div>\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-6-1-5719j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n</div>\n</div>\n\n<div class=\"col-sm-6\">\n<div>\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-7-1-5724j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<div>\n<h2 class=\"head-black\"><b>Bền Bỉ Trước Mọi Điều Kiện Thời Tiết</b></h2>\n\n<p>Bambu PETG Translucent sở hữu khả năng chống va đập vượt trội, giúp các chi tiết in luôn bền chắc trong quá trình sử dụng. Bên cạnh khả năng chống nước, vật liệu còn chống tia UV hiệu quả, duy trì độ bền và tính thẩm mỹ ngay cả khi sử dụng ngoài trời trong thời gian dài.</p>\n</div>\n\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-8-1-5717j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n\n<div>\n<h2 class=\"head-black\"><b>Khả Năng Truyền Sáng Vượt Trội</b></h2>\n\n<p>Được tối ưu hóa cho khả năng truyền sáng tối đa, Bambu PETG Translucent mang đến hiệu ứng bán trong suốt nổi bật, giúp các bản in hiển thị ánh sáng và màu sắc một cách tự nhiên.</p>\n</div>\n\n<div class=\"row\">\n<div class=\"col-sm-6\">\n<div>\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-9-1-5716j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n</div>\n</div>\n\n<div class=\"col-sm-6\">\n<div>\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-10-5715j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<p><i>Lưu ý: Mức độ trong suốt của bản in sẽ khác nhau tùy theo kích thước, thiết kế mô hình và các thông số in như tốc độ in, nhiệt độ đầu phun và mật độ infill. Để đạt hiệu ứng truyền sáng tốt nhất, vui lòng tham khảo hướng dẫn in PETG Translucent.</i></p>\n\n<h2 class=\"head-black\"><b>In 3D Dễ Dàng Và Ổn Định</b></h2>\n\n<p>Bambu PETG Translucent sử dụng công thức vật liệu được tối ưu hóa để mang đến trải nghiệm in 3D mượt mà. Nhờ giảm thiểu hiệu quả các lỗi thường gặp như kéo sợi, vón cục, bám đầu phun và rò rỉ nhựa, sợi nhựa giúp quá trình in diễn ra ổn định hơn, cho ra những bản in chất lượng với ít công sức tinh chỉnh.</p>\n\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-11-5714j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n\n<div>\n<h2 class=\"head-black\"><b>Hạn Chế Cong Vênh Hiệu Quả</b></h2>\n\n<p>Với khả năng chống cong vênh vượt trội, Bambu PETG Translucent có thể in ổn định trên cả máy in 3D dạng kín và dạng mở. Sau khi hoàn thiện, bản in vẫn giữ được độ ổn định kích thước cao, mang lại các chi tiết chính xác và sắc nét.</p>\n</div>\n\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-12-5713j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n\n<h3><b>Lưu Ý Khi In</b></h3>\n\n<ul>\n\t<li>Bambu PETG Translucent cần được sấy khô trước khi sử dụng và phải được bảo quản chống ẩm trong suốt quá trình in. Nếu sợi nhựa hút ẩm, bản in có thể xuất hiện bọt khí, làm giảm chất lượng bề mặt và độ bền của chi tiết. Điều kiện sấy được khuyến nghị là 65°C trong 8 giờ. Để biết thêm chi tiết, vui lòng tham khảo hướng dẫn sấy khô sợi nhựa trên WIKI.</li>\n\t<li>Khi in Bambu PETG Translucent với các thông số in phù hợp, bạn có thể tạo ra hiệu ứng từ bán trong suốt có màu đến gần như trong suốt có màu. Để đạt hiệu quả tốt nhất, vui lòng tham khảo hướng dẫn in PETG Translucent trên WIKI.</li>\n\t<li>Lưu ý: Độ trong của bản in có thể thay đổi tùy thuộc vào kích thước, độ dày, cấu trúc mô hình và các thông số in, bao gồm tốc độ in, nhiệt độ đầu phun và mật độ infill.</li>\n</ul>\n\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-13-5712j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n\n<h2 class=\"head-black\"><b>Khả Năng Tương Thích Phụ Kiện</b></h2>\n\n<div>\n<table class=\"table\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><b>Phụ kiện</b></td>\n\t\t\t<td><b>Khuyến nghị</b></td>\n\t\t\t<td><b>Không khuyến nghị</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Bề mặt in (Build Plate)</b></td>\n\t\t\t<td>• Cool Plate SuperTack\n\t\t\t<p>• Smooth PEI Plate</p>\n\n\t\t\t<p>• Textured PEI Plate</p>\n\t\t\t</td>\n\t\t\t<td>Không có</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Hotend</b></td>\n\t\t\t<td>• Hotend với đầu phun <b>thép tôi</b> 0.4 mm / 0.6 mm / 0.8 mm\n\t\t\t<p>• Hotend với đầu phun <b>thép không gỉ</b> 0.4 mm</p>\n\t\t\t</td>\n\t\t\t<td>• Hotend với đầu phun <b>thép không gỉ</b> 0.2 mm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Keo dính</b></td>\n\t\t\t<td><b>Bambu Liquid Glue</b></td>\n\t\t\t<td>Không có</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Keo khô</b></td>\n\t\t\t<td><b>Glue Stick</b></td>\n\t\t\t<td>Không có</td>\n\t\t</tr>\n\t</tbody>\n</table>\n</div>\n\n<h3><b>Bảng Mã Màu PETG Translucent</b></h3>\n\n<div>\n<table class=\"table\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><b>Màu sắc</b></td>\n\t\t\t<td><b>Mã Hex</b></td>\n\t\t\t<td><b>Tên màu</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Xám Translucent</td>\n\t\t\t<td>#8E8E8E</td>\n\t\t\t<td>Xám</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Xanh dương nhạt Translucent</td>\n\t\t\t<td>#61B0FF</td>\n\t\t\t<td>Xanh dương nhạt</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Xanh ô liu Translucent</td>\n\t\t\t<td>#748C45</td>\n\t\t\t<td>Xanh ô liu</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Nâu Translucent</td>\n\t\t\t<td>#C9A381</td>\n\t\t\t<td>Nâu</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Xanh ngọc Translucent</td>\n\t\t\t<td>#77EDD7</td>\n\t\t\t<td>Xanh ngọc</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Cam Translucent</td>\n\t\t\t<td>#FF911A</td>\n\t\t\t<td>Cam</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Tím Translucent</td>\n\t\t\t<td>#D6ABFF</td>\n\t\t\t<td>Tím</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Hồng Translucent</td>\n\t\t\t<td>#F9C1BD</td>\n\t\t\t<td>Hồng</td>\n\t\t</tr>\n\t</tbody>\n</table>\n</div>\n\n<h2 class=\"head-black\"><b>RFID cho In Ấn Thông Minh</b></h2>\n\n<p>Mọi thông số in đều được tích hợp trong chip RFID và được hệ thống AMS (Hệ thống cấp vật liệu tự động) tự động nhận diện.</p>\n\n<p>Chỉ cần nạp nhựa và bắt đầu in! Không còn phải thiết lập thông số thủ công.&nbsp;</p>\n\n<div>\n<h3>Bộ Sản Phẩm Bao Gồm</h3>\n</div>\n\n<div class=\"row\">\n<div class=\"col-sm-6\">\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-14-5711j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<div>\n<p><i>Sợi nhựa kèm cuộn (Spool) ×1 Gói hút ẩm ×1</i></p>\n\n<p><b>Lưu ý:</b> Phiên bản Refill chỉ bao gồm lõi sợi nhựa (Filament Refill) và không đi kèm cuộn (Spool).</p>\n</div>\n</div>\n</div>\n\n<div class=\"col-sm-6\">\n<div>\n<div>\n<p><img src=\"/images/bambu-lab-petg-translucent-nhua-cuon-in-3d-15-5723j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<div>\n<p><i>Hộp đựng nhựa Bambu Lab</i></p>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<h3 class=\"article-body-title\">Thông số kỹ thuật</h3>\n                    <h2 class=\"head-black\"><b>Thông Số In Khuyến Nghị</b></h2>\n\n<div>\n<table class=\"table\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><b>Hạng mục</b></td>\n\t\t\t<td><b>Thông số</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Điều kiện sấy (tủ sấy đối lưu)</b></td>\n\t\t\t<td><b>65°C trong 8 giờ</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Độ ẩm khi in và bảo quản vật liệu</b></td>\n\t\t\t<td><b>&lt; 20% RH</b> (hộp kín, kèm gói hút ẩm)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Nhiệt độ đầu phun</b></td>\n\t\t\t<td><b>230–260°C</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Nhiệt độ bàn in (có keo dính)</b></td>\n\t\t\t<td><b>65–75°C</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Tốc độ in</b></td>\n\t\t\t<td><b>&lt; 220 mm/s</b></td>\n\t\t</tr>\n\t</tbody>\n</table>\n</div>\n\n<h3><b>Đặc Tính Vật Lý</b></h3>\n\n<div>\n<table class=\"table\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><b>Thuộc tính</b></td>\n\t\t\t<td><b>Giá trị</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Khối lượng riêng</b></td>\n\t\t\t<td><b>1,25 g/cm³</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Nhiệt độ hóa mềm Vicat</b></td>\n\t\t\t<td><b>79°C</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Nhiệt độ biến dạng nhiệt (HDT)</b></td>\n\t\t\t<td><b>74°C</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Nhiệt độ nóng chảy</b></td>\n\t\t\t<td><b>228°C</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Chỉ số chảy nóng chảy (MFI)</b></td>\n\t\t\t<td><b>11,7 ± 1,5 g/10 phút</b></td>\n\t\t</tr>\n\t</tbody>\n</table>\n</div>\n\n<h3><b>Đặc Tính Cơ Học</b></h3>\n\n<div>\n<table class=\"table\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><b>Thuộc tính</b></td>\n\t\t\t<td><b>Giá trị</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Độ bền kéo</b></td>\n\t\t\t<td><b>33 ± 4 MPa</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Độ giãn dài khi đứt</b></td>\n\t\t\t<td><b>8,2 ± 1,3%</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Mô đun uốn</b></td>\n\t\t\t<td><b>1610 ± 130 MPa</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Độ bền uốn</b></td>\n\t\t\t<td><b>68 ± 3 MPa</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Độ bền va đập</b></td>\n\t\t\t<td><b>37,4 ± 3,3 kJ/m²</b></td>\n\t\t</tr>\n\t</tbody>\n</table>\n</div>",
+    "policy": [
+      "Đổi trả 7 ngày đối với lỗi từ nhà sản xuất",
+      "Freeship COD toàn quốc cho đơn hàng trên 2.000.000đ",
+      "Cam kết sản phẩm chính hãng 100%"
+    ],
+    "related": []
+  },
+  "/bo-dung-cu-1362p.html": {
+    "kind": "listing",
+    "title": "Bộ Dụng Cụ",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Phụ Kiện Máy In 3D",
+        "href": "/phu-kien-may-in-3d-1332p.html"
+      },
+      {
+        "label": "Bộ Dụng Cụ",
+        "href": "/bo-dung-cu-1362p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/dau-in-3d-1363p.html": {
+    "kind": "listing",
+    "title": "Đầu In 3D",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Phụ Kiện Máy In 3D",
+        "href": "/phu-kien-may-in-3d-1332p.html"
+      },
+      {
+        "label": "Đầu In 3D",
+        "href": "/dau-in-3d-1363p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/dung-cu-diy-1340p.html": {
+    "kind": "listing",
+    "title": "Dụng Cụ DIY",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Dụng Cụ DIY",
+        "href": "/dung-cu-diy-1340p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/fep-nfep-pfa-acf-1366p.html": {
+    "kind": "listing",
+    "title": "Fep, Nfep=PFA , ACF",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Phụ Kiện Máy In 3D",
+        "href": "/phu-kien-may-in-3d-1332p.html"
+      },
+      {
+        "label": "Fep, Nfep=PFA , ACF",
+        "href": "/fep-nfep-pfa-acf-1366p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/he-thong-quet-3d-tu-dong-1359p.html": {
+    "kind": "listing",
+    "title": "Hệ Thống Quét 3D Tự Động",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy quét 3D",
+        "href": "/may-quet-3d-1331p.html"
+      },
+      {
+        "label": "Hệ Thống Quét 3D Tự Động",
+        "href": "/he-thong-quet-3d-tu-dong-1359p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/man-hinh-lcd-1367p.html": {
+    "kind": "listing",
+    "title": "Màn Hình LCD",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Phụ Kiện Máy In 3D",
+        "href": "/phu-kien-may-in-3d-1332p.html"
+      },
+      {
+        "label": "Màn Hình LCD",
+        "href": "/man-hinh-lcd-1367p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/may-cat-cnc-1333p.html": {
+    "kind": "listing",
+    "title": "Máy Cắt CNC",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy Cắt CNC",
+        "href": "/may-cat-cnc-1333p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/may-cat-laser-1334p.html": {
+    "kind": "listing",
+    "title": "Máy Cắt Laser",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy Cắt Laser",
+        "href": "/may-cat-laser-1334p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/may-han-1336p.html": {
+    "kind": "listing",
+    "title": "Máy Hàn",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy Hàn",
+        "href": "/may-han-1336p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/may-in-3d-1329p.html": {
+    "kind": "listing",
+    "title": "Máy in 3D",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy in 3D",
+        "href": "/may-in-3d-1329p.html"
+      }
+    ],
+    "cards": [
+      "/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-153-77-165mm-566.html",
+      "/may-in-resin-anycubic-photon-p1-max-565.html",
+      "/may-in-3d-flashforge-creator-5-pro-564.html",
+      "/may-in-3d-flashforge-creator-5-563.html",
+      "/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-562.html"
+    ]
+  },
+  "/may-in-3d-cong-nghiep-1343p.html": {
+    "kind": "listing",
+    "title": "Máy In 3D Công Nghiệp",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy in 3D",
+        "href": "/may-in-3d-1329p.html"
+      },
+      {
+        "label": "Máy In 3D Công Nghiệp",
+        "href": "/may-in-3d-cong-nghiep-1343p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/may-in-3d-fdm-1341p.html": {
+    "kind": "listing",
+    "title": "Máy In 3D FDM",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy in 3D",
+        "href": "/may-in-3d-1329p.html"
+      },
+      {
+        "label": "Máy In 3D FDM",
+        "href": "/may-in-3d-fdm-1341p.html"
+      }
+    ],
+    "cards": [
+      "/may-in-3d-flashforge-creator-5-pro-564.html",
+      "/may-in-3d-flashforge-creator-5-563.html",
+      "/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-562.html"
+    ]
+  },
+  "/may-in-3d-flashforge-creator-5-563.html": {
+    "kind": "detail",
+    "title": "Máy In 3D Flashforge Creator 5",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy in 3D",
+        "href": "/may-in-3d-1329p.html"
+      },
+      {
+        "label": "Máy In 3D FDM",
+        "href": "/may-in-3d-fdm-1341p.html"
+      },
+      {
+        "label": "Máy In 3D Flashforge Creator 5",
+        "href": "/may-in-3d-flashforge-creator-5-563.html"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Mã SP:",
+        "value": "SP002"
+      },
+      {
+        "label": "Thương hiệu:",
+        "value": "Flashforge"
+      }
+    ],
+    "summary": "<ul>\n\t<li>Tên Sản Phẩm: Creator 5</li>\n\t<li>Phần mềm Slicer: Orca-Flashforge, OrcaSlicer</li>\n\t<li>Công nghệ: FDM</li>\n\t<li>Giao diện điều khiển: Cảm ứng màu 4-inch (800 × 480)</li>\n\t<li>Kết nối: USB, LAN, WIFI</li>\n\t<li>Độ dày lớp: 0.01-0.2 mm</li>\n\t<li>Tốc độ in: Lên đến 600 mm/s (Khuyến nghị 300 mm/s)</li>\n\t<li>Khổ In: 256 × 256 × 256 mm</li>\n\t<li>Yêu cầu nguồn: 500W</li>\n\t<li>Cân nặng: Khối lượng tịnh 14kg (Tổng 18kg)</li>\n\t<li>Thương hiệu: Flashforge</li>\n\t<li>Ứng dụng: Mô hình</li>\n</ul>",
+    "price": "17,500,000 đ",
+    "oldPrice": "18,480,000 đ",
+    "discount": "5",
+    "gallery": [
+      "/images/may-in-3d-flashforge-creator-5-1-5650j44.webp",
+      "/images/may-in-3d-flashforge-creator-5-2-5649j44.webp",
+      "/images/may-in-3d-flashforge-creator-5-3-5648j44.webp",
+      "/images/may-in-3d-flashforge-creator-5-4-5647j44.webp"
+    ],
+    "options": [],
+    "choices": [],
+    "description": "<h3 class=\"article-body-title\">Mô tả chi tiết</h3>\n                    \n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<h2 class=\"head-black\"><strong>Máy in 3D Flashforge Creator 5 </strong></h2>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<div>\n<div>\n<p><img src=\"/images/may-in-3d-flashforge-creator-5-1-1-5657j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<h2 class=\"head-black\"><strong>FlashSwap™</strong></h2>\n\n<p>Công nghệ in FDM thế hệ mới, được vận hành bởi hệ thống đa vòi phun có thể hoán đổi và quy trình làm việc thông minh.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<div>\n<h2 class=\"head-black\">Flashforge Creator 5 Khả Năng In đa màu nhanh hơn tới 500%</h2>\n</div>\n\n<div>\n<div>\n<div>\n<div>\n<div>\n<p><img src=\"/images/may-in-3d-flashforge-creator-5-2-1-5654j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<div>\n<h2 class=\"head-black\">Gần như không lãng phí nhựa</h2>\n</div>\n\n<div>\n<div>\n<div class=\"row\">\n<div class=\"col-sm-6\">\n<div>\n<p><img src=\"/images/may-in-3d-flashforge-creator-5-3-1-5655j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n\n<div class=\"col-sm-6\">\n<div>\n<p><img src=\"/images/may-in-3d-flashforge-creator-5-4-1-5656j44.webp\" loading=\"lazy\" alt=\"\">&nbsp;</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<h2 class=\"head-black\">Trong hộp Flashforge Creator 5 có gì?</h2>\n\n<p><img src=\"/images/may-in-3d-flashforge-creator-5-7-5651j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<div>\n<h2 class=\"head-black\">&nbsp;</h2>\n</div>\n<h3 class=\"article-body-title\">Thông số kỹ thuật</h3>\n                    <table class=\"table\">\n\t<thead>\n\t\t<tr>\n\t\t\t<td><strong>Đặc tính</strong></td>\n\t\t\t<td><strong>Chi tiết thông số</strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Dòng máy</b></td>\n\t\t\t<td>Creator 5</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Số lượng máy đùn</b></td>\n\t\t\t<td>4 đầu in độc lập (Independent Toolheads)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Kích thước vùng in</b></td>\n\t\t\t<td>256 × 256 × 256 mm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Tốc độ in tối đa</b></td>\n\t\t\t<td>300 mm/s</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Tốc độ di chuyển tối đa</b></td>\n\t\t\t<td>600 mm/s</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Gia tốc tối đa</b></td>\n\t\t\t<td>30,000 mm/s²</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Lưu lượng tối đa</b></td>\n\t\t\t<td>32 mm³/s</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Nhiệt độ đầu in tối đa</b></td>\n\t\t\t<td>320°C</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Nhiệt độ bàn in tối đa</b></td>\n\t\t\t<td>120°C</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Độ dày lớp in</b></td>\n\t\t\t<td>0.1 – 0.4 mm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Đường kính vòi phun</b></td>\n\t\t\t<td>0.4 mm (Tiêu chuẩn), có thể tháo rời</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Bàn in</b></td>\n\t\t\t<td>Thép dẻo PEI (Bề mặt nhám)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Cân bàn / Cân chỉnh PA</b></td>\n\t\t\t<td>Tự động hoàn toàn</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Màn hình điều khiển</b></td>\n\t\t\t<td>Cảm ứng màu 4-inch (800 × 480)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Camera giám sát</b></td>\n\t\t\t<td>Full HD (1920 × 1080 @ 30 fps)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Vật liệu hỗ trợ</b></td>\n\t\t\t<td>PLA, PETG, TPU, PLA-CF, PETG-CF, SILK, PVA, BVOH…</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Vật liệu kỹ thuật cao</b>*</td>\n\t\t\t<td>PA-CF, ASA, ABS, PET-CF (Cần bộ Enclosure Kit)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Kết nối</b></td>\n\t\t\t<td>USB / WiFi (2.4GHz &amp; 5GHz)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Phần mềm cắt lớp</b></td>\n\t\t\t<td>Orca-Flashforge, OrcaSlicer</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Kích thước máy</b></td>\n\t\t\t<td>520 x 443 x 710 mm (đầy đủ phụ kiện)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Trọng lượng</b></td>\n\t\t\t<td>Khối lượng tịnh 14kg (Tổng 18kg)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Công suất</b></td>\n\t\t\t<td>500W</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Cấu trúc</b></td>\n\t\t\t<td>Khung hở (Open Frame)</td>\n\t\t</tr>\n\t</thead>\n</table>",
+    "policy": [
+      "Đổi trả 7 ngày đối với lỗi từ nhà sản xuất",
+      "Freeship COD toàn quốc cho đơn hàng trên 2.000.000đ",
+      "Cam kết sản phẩm chính hãng 100%"
+    ],
+    "related": [
+      "/may-in-3d-flashforge-creator-5-pro-564.html",
+      "/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-562.html"
+    ]
+  },
+  "/may-in-3d-flashforge-creator-5-pro-564.html": {
+    "kind": "detail",
+    "title": "Máy In 3D Flashforge Creator 5 Pro",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy in 3D",
+        "href": "/may-in-3d-1329p.html"
+      },
+      {
+        "label": "Máy In 3D FDM",
+        "href": "/may-in-3d-fdm-1341p.html"
+      },
+      {
+        "label": "Máy In 3D Flashforge Creator 5 Pro",
+        "href": "/may-in-3d-flashforge-creator-5-pro-564.html"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Mã SP:",
+        "value": "SP0003"
+      }
+    ],
+    "summary": "<div>\n<ul>\n\t<li>Tên Sản Phẩm: Creator 5 Pro</li>\n\t<li>Phần mềm Slicer: Orca-Flashforge, OrcaSlicer</li>\n\t<li>Công nghệ: FDM</li>\n\t<li>Giao diện điều khiển: Cảm ứng màu 4-inch (800 × 480)</li>\n\t<li>Kết nối: USB, LAN, WIFI</li>\n\t<li>Độ dày lớp: 0.01-0.2 mm</li>\n\t<li>Tốc độ in: Lên đến 600 mm/s (Khuyến nghị 300 mm/s)</li>\n\t<li>Khổ In: 256 × 256 × 256 mm</li>\n\t<li>Yêu cầu nguồn: 500W</li>\n\t<li>Cân nặng: Khối lượng tịnh 14kg (Tổng 18kg)</li>\n\t<li>Thương hiệu: Flashforge</li>\n\t<li>Ứng dụng: Mô hình</li>\n</ul>\n</div>",
+    "price": "22,400,000 đ",
+    "oldPrice": "0",
+    "discount": "0",
+    "gallery": [
+      "/images/may-in-3d-flashforge-creator-5-pro-1-5660j44.webp",
+      "/images/may-in-3d-flashforge-creator-5-pro-5-5658j44.webp",
+      "/images/may-in-3d-flashforge-creator-5-pro-3-5663j44.webp",
+      "/images/may-in-3d-flashforge-creator-5-pro-6-5662j44.webp",
+      "/images/may-in-3d-flashforge-creator-5-pro-2-5661j44.webp",
+      "/images/may-in-3d-flashforge-creator-5-pro-4-5659j44.webp"
+    ],
+    "options": [],
+    "choices": [],
+    "description": "<h3 class=\"article-body-title\">Mô tả chi tiết</h3>\n                    <h2 class=\"head-black\"><strong>Máy in 3D Flashforge Creator 5 Pro</strong></h2>\n\n<p><img src=\"/images/may-in-3d-flashforge-creator-5-pro-1-1-5668j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<h2 class=\"head-black\">Không phát sinh nhựa thừa khi chuyển đổi vật liệu</h2>\n\n<p><img src=\"/images/may-in-3d-flashforge-creator-5-pro-2-1-5669j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<h2 class=\"head-black\">Gần như không lãng phí nhựa, Hiệu suất tối đa</h2>\n\n<div class=\"row\">\n<div class=\"col-sm-6\">\n<p><img src=\"/images/may-in-3d-flashforge-creator-5-pro-3-1-5666j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<div class=\"col-sm-6\">\n<p><img src=\"/images/may-in-3d-flashforge-creator-5-pro-4-1-5667j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n\n<h2 class=\"head-black\">Bảo Vệ Toàn Diện Với Flashforge Creator 5 Pro</h2>\n\n<p><b>Ấn An Toàn, Yên Tĩnh và Ổn Định—Trong Mọi Lần In</b></p>\n\n<p>Thiết kế kín hoàn toàn của chúng tôi giúp bảo vệ bạn, máy in, trẻ nhỏ và thú cưng luôn an toàn, đồng thời kiểm soát mùi nhựa và giảm độ ồn từ <b>65dB xuống còn 55dB</b>. Nhiệt độ ổn định đảm bảo các lớp in mịn màng hơn và chất lượng bản in luôn đạt mức cao nhất.</p>\n\n<h2 class=\"head-black\">Chế Độ Gia Nhiệt Flashforge Creator 5 Pro</h2>\n\n<p><strong>Gia nhiệt nhanh đến 65°C với khả năng kiểm soát chính xác</strong></p>\n\n<p>Loại bỏ tình trạng cong vênh và nứt nẻ cho các dòng nhựa ABS, ASA, PC &amp; PA — đảm bảo độ chính xác hoàn hảo về kích thước.</p>\n\n<p><img src=\"/images/may-in-3d-flashforge-creator-5-pro-5-1-5665j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<h2 class=\"head-black\">Trong hộp Flashforge Creator 5 Pro có gì?</h2>\n\n<p><img src=\"/images/may-in-3d-flashforge-creator-5-pro-6-1-5664j44.webp\" loading=\"lazy\" alt=\"\"></p>\n<h3 class=\"article-body-title\">Thông số kỹ thuật</h3>\n                    <table class=\"table\">\n\t<thead>\n\t\t<tr>\n\t\t\t<td><strong>Đặc tính</strong></td>\n\t\t\t<td><strong>Chi tiết thông số</strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Dòng máy</b></td>\n\t\t\t<td>Creator 5 Pro</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Số lượng máy đùn</b></td>\n\t\t\t<td>4 đầu in độc lập (Independent Toolheads)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Kích thước vùng in</b></td>\n\t\t\t<td>256 × 256 × 256 mm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Tốc độ in tối đa</b></td>\n\t\t\t<td>300 mm/s</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Tốc độ di chuyển tối đa</b></td>\n\t\t\t<td>600 mm/s</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Gia tốc tối đa</b></td>\n\t\t\t<td>30,000 mm/s²</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Lưu lượng tối đa</b></td>\n\t\t\t<td>32 mm³/s</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Nhiệt độ đầu in tối đa</b></td>\n\t\t\t<td>320°C</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Nhiệt độ bàn in tối đa</b></td>\n\t\t\t<td>120°C</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Độ dày lớp in</b></td>\n\t\t\t<td>0.1 – 0.4 mm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Đường kính vòi phun</b></td>\n\t\t\t<td>0.4 mm (Tiêu chuẩn), có thể tháo rời</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Bàn in</b></td>\n\t\t\t<td>Thép dẻo PEI (Bề mặt nhám)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Cân bàn / Cân chỉnh PA</b></td>\n\t\t\t<td>Tự động hoàn toàn</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Màn hình điều khiển</b></td>\n\t\t\t<td>Cảm ứng màu 4-inch (800 × 480)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Camera giám sát</b></td>\n\t\t\t<td>Full HD (1920 × 1080 @ 30 fps)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Vật liệu hỗ trợ</b></td>\n\t\t\t<td>PLA, PETG, TPU, PLA-CF, PETG-CF, SILK, PVA, BVOH…</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Vật liệu kỹ thuật cao</b>*</td>\n\t\t\t<td>PA-CF, ASA, ABS, PET-CF (Cần bộ Enclosure Kit)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Kết nối</b></td>\n\t\t\t<td>USB / WiFi (2.4GHz &amp; 5GHz)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Phần mềm cắt lớp</b></td>\n\t\t\t<td>Orca-Flashforge, OrcaSlicer</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Kích thước máy</b></td>\n\t\t\t<td>520 x 443 x 710 mm (đầy đủ phụ kiện)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Trọng lượng</b></td>\n\t\t\t<td>Khối lượng tịnh 14kg (Tổng 18kg)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Công suất</b></td>\n\t\t\t<td>500W</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Cấu trúc</b></td>\n\t\t\t<td>Khung hở (Open Frame)</td>\n\t\t</tr>\n\t</thead>\n</table>",
+    "policy": [
+      "Đổi trả 7 ngày đối với lỗi từ nhà sản xuất",
+      "Freeship COD toàn quốc cho đơn hàng trên 2.000.000đ",
+      "Cam kết sản phẩm chính hãng 100%"
+    ],
+    "related": [
+      "/may-in-3d-flashforge-creator-5-563.html",
+      "/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-562.html"
+    ]
+  },
+  "/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-562.html": {
+    "kind": "detail",
+    "title": "Máy In 3D Nhiều Màu Bambu Lab A2L (Bản Quốc Tế)",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy in 3D",
+        "href": "/may-in-3d-1329p.html"
+      },
+      {
+        "label": "Máy In 3D FDM",
+        "href": "/may-in-3d-fdm-1341p.html"
+      },
+      {
+        "label": "Máy In 3D Nhiều Màu Bambu Lab A2L (Bản Quốc Tế)",
+        "href": "/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-562.html"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Mã SP:",
+        "value": "SP0001"
+      },
+      {
+        "label": "Thương hiệu:",
+        "value": "Bambu Lab"
+      }
+    ],
+    "summary": "<h5>Thông số kỹ thuật</h5>\n\n<div>\n<ul>\n\t<li>Tên Sản Phẩm: Bambu Lab A2L</li>\n\t<li>Hệ thống: Động cơ Servo</li>\n\t<li>Phần mềm Slicer: Bambu Studio</li>\n\t<li>Công nghệ: FDM</li>\n\t<li>Kết nối: USB, LAN, WIFI</li>\n\t<li>Khổ In: 330×320×325 mm</li>\n\t<li>Kích thước máy in: 544×529×505 mm</li>\n\t<li>Cân nặng: 12.8 kg</li>\n\t<li>Thương hiệu: BambuLab</li>\n\t<li>Ứng dụng: Mô hình, giáo dục, in mẫu</li>\n</ul>\n</div>",
+    "price": "11,499,000 đ",
+    "oldPrice": "0",
+    "discount": "0",
+    "gallery": [
+      "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-4-5621j44.webp",
+      "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-5-5625j44.webp",
+      "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-2-5624j44.webp",
+      "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-7-5623j44.webp",
+      "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-6-5619j44.webp",
+      "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-1-5626j44.webp",
+      "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-8-5622j44.webp",
+      "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-10-5618j44.webp",
+      "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-11-5617j44.webp"
+    ],
+    "options": [
+      {
+        "label": "Chọn gói",
+        "values": [
+          {
+            "id": "282",
+            "label": "Thường",
+            "image": ""
+          },
+          {
+            "id": "283",
+            "label": "Combo",
+            "image": ""
+          }
+        ]
+      }
+    ],
+    "choices": [
+      {
+        "ids": [
+          "283"
+        ],
+        "image": "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-1-5626j44.webp",
+        "images": [
+          "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-1-5626j44.webp",
+          "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-8-5622j44.webp",
+          "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-10-5618j44.webp",
+          "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-11-5617j44.webp"
+        ],
+        "price": 14999000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "282"
+        ],
+        "image": "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-4-5621j44.webp",
+        "images": [
+          "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-4-5621j44.webp",
+          "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-5-5625j44.webp",
+          "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-2-5624j44.webp",
+          "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-7-5623j44.webp",
+          "/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-6-5619j44.webp"
+        ],
+        "price": 11499000,
+        "oldPrice": 0,
+        "default": true
+      }
+    ],
+    "description": "<h3 class=\"article-body-title\">Mô tả chi tiết</h3>\n                    \n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<h2 class=\"head-black\"><b>Bambu Lab A2L</b></h2>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<div>\n<p>Giờ đây, bạn có thể in trọn vẹn một chiếc mũ bảo hiểm full-scale (tỉ lệ 1:1) nguyên khối, hay sản xuất hàng loạt 40 món đồ chơi fidget chỉ trong một lần bấm máy. Những dự án trước đây từng bắt buộc bạn phải cắt nhỏ mô hình – hoặc phải in lại từ đầu do các mối nối bị lệch – thì nay tất cả đều nằm gọn trong bàn in</p>\n</div>\n\n<div>\n<div>\n<div>\n<div>\n<p><img src=\"/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-10-1-5632j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<div>\n<h4>Bambu lab A1</h4>\n</div>\n</div>\n</div>\n\n<div>\n<div>\n<div>\n<p><img src=\"/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-11-1-5629j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<div>\n<h4>Bambu Lab A2L</h4>\n</div>\n</div>\n</div>\n</div>\n\n<div>\n<p><strong>Mô-đun mở rộng linh hoạt</strong></p>\n\n<h3>Bứt phá giới hạn với tính năng cắt bằng lưỡi dao chuyên dụng</h3>\n\n<p>Chỉ cần thay nắp cụm đầu in bằng mô-đun cắt, chiếc A2L của bạn sẽ lập tức biến hình — không còn là một chiếc máy in thuần túy, nó đã trở thành một chiếc máy cắt thực thụ. Từ hình dán sticker, da thuộc, vải cho đến giấy. Bạn cần bộ tem decal custom cho chiếc máy bay mô hình? Xong ngay. Một lớp da bọc cao cấp cho chuôi thanh kiếm Excalibur? Quá đơn giản.</p>\n</div>\n\n<div class=\"row\">\n<div class=\"col-sm-6\">\n<div>\n<div>\n<p><img src=\"/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-12-5636j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<div>\n<h4>Định vị qua điện thoại</h4>\n</div>\n</div>\n</div>\n\n<div class=\"col-sm-6\">\n<div>\n<div>\n<p><img src=\"/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-13-5634j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<div>\n<h4>Cắt đề-can / Cắt sticker</h4>\n</div>\n</div>\n</div>\n</div>\n\n<div>\n<p><strong>Tối ưu hóa cho sự ổn định </strong></p>\n\n<h3>Bambu Lab A2L bàn chuyển động (Bed-Slinger) ổn định như hệ trục CoreXY</h3>\n</div>\n\n<div>\n<ul>\n\t<li>Khử rung chủ động theo thời gian thực</li>\n\t<li>Bộ giảm chấn hạt cơ học</li>\n</ul>\n\n<div class=\"row\">\n<p>Mô hình càng cao, trọng lượng càng tăng, kéo theo sự thay đổi về tần số rung động của toàn bộ thân máy. Phần lớn các máy in 3D hiện nay chỉ chạy tính năng định hình xung động (input shaping) một lần duy nhất lúc khởi động rồi bỏ qua.</p>\n\n<p><b>Bambu Lab A2L</b> thì khác — máy sở hữu công nghệ <b>Khử rung chủ động (Adaptive Vibration Compensation)</b>. Đây là một ma trận hiệu chuẩn theo thời gian thực, tự động tính toán cả vị trí của cụm đầu in lẫn sự thay đổi trọng lượng trên bàn in. Từ đó, máy liên tục tinh chỉnh mô hình cộng hưởng theo từng lớp (layer) khi mô hình lớn dần. Kết quả là lớp in cuối cùng luôn sắc nét và mịn màng y như lớp in đầu tiên.</p>\n\n<div>\n<p><img src=\"/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-15-5630j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<p>Bên trong hệ khung con lăn (gantry) của A2L được tích hợp hai <b>Bộ giảm chấn hạt (Granular Dampers)</b> — đây là các khoang kín chứa đầy các hạt mịn giúp triệt tiêu rung động thông qua vô số va chạm siêu nhỏ (micro-collisions). Kỹ thuật giảm chấn này vốn được mượn từ ngành hàng không vũ trụ và máy móc chính xác, cực kỳ hiếm thấy trên các dòng máy in 3D để bàn.</p>\n\n<p>Kết quả là: các vết gợn sóng bề mặt và hiện tượng bóng ma (ghost lines) hoàn toàn bị loại bỏ khỏi mẫu in của bạn, ngay cả khi in ở chiều cao tối đa.</p>\n\n<div>\n<p><img src=\"/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-16-5635j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n</div>\n\n<div>\n<p><strong>Hệ thống cấp nhựa tự động </strong></p>\n\n<h3>In đa màu chưa bao giờ dễ dàng đến thế</h3>\n\n<p>Công nghệ in nhiều màu vốn không còn quá mới mẻ. Thế nhưng, việc thực hiện hàng ngàn lần chuyển màu liên tục mà không một lần bị kẹt nhựa mới là điều thực sự khác biệt. Đó chính là tiêu chuẩn mà dòng <b>AMS lite</b> được thiết kế để vượt qua.</p>\n\n<p>Hơn một triệu người dùng trên toàn thế giới đã thử thách hệ thống này qua những dự án in dài ngày với mật độ chuyển màu dày đặc — kiểu dự án mà chỉ cần một lần đổi nhựa lỗi là có thể phá hỏng công sức của cả 12 giờ làm việc trước đó — AMS lite vẫn bền bỉ hoạt động, liên tục thay nhựa mượt mà.</p>\n</div>\n\n<div>\n<h3>Hỗ trợ hệ thống AMS Thế hệ thứ 2 (Support 2nd-Gen AMS)</h3>\n\n<p>Nâng cấp không gian bảo quản nhựa và khả năng in đa màu vượt trội</p>\n\n<p>Khi kết hợp <b>Bambu Lab A2L</b> cùng hệ thống <b>AMS 2 (2nd-Gen AMS)</b>, các cuộn nhựa của bạn sẽ được bảo vệ trong một hộp kín hoàn toàn và có khả năng kiểm soát độ ẩm chuyên biệt. Nhựa sẽ được sấy khô theo nhu cầu ngay trước mỗi lần in và luôn được giữ trong môi trường kín khí tuyệt đối giữa các phiên in.</p>\n\n<p><strong>In tối đa lên đến 19 màu | Sấy nhựa chủ động | Hộp bảo quản kín khí</strong></p>\n\n<p>Bạn cần nhiều màu sắc hơn? Bạn muốn chạy đồng thời các loại vật liệu khác nhau? Cả hai hệ thống <b>AMS lite</b> và <b>AMS 2</b> đều sử dụng chung một hệ thống đệm tích hợp (embedded buffer system). Nhờ đó, bạn có thể xếp chồng và kết hợp linh hoạt giữa chúng: 4 cuộn, 8 cuộn, hay thậm chí là 16 cuộn nhựa — bất kể dự án của bạn phức tạp đến đâu, tất cả đều được cấp vào máy một cách mượt mà thông qua một hàng đợi duy nhất.</p>\n</div>\n\n<div>\n<div>\n<p><img src=\"/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-20-5628j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n\n<div>\n<p><strong>Giám sát in thông minh </strong></p>\n\n<h3>Vận hành tự động — Yên tâm in ấn</h3>\n\n<p>Phần lớn các lỗi in 3D đều diễn ra trong im lặng — đầu phun thì vẫn liên tục di chuyển, nhưng mô hình thực tế đã ngừng tạo hình từ nhiều giờ trước.</p>\n\n<p>Để giải quyết triệt để điều này, hệ thống cảm biến dọc theo đường dẫn nhựa, kết hợp cùng động cơ đùn PMSM đóng vai trò như một nút phản hồi, liên tục cung cấp dữ liệu cho thuật toán thông minh do Bambu Lab phát triển. Thuật toán này có khả năng phát hiện ngay lập tức các sự cố như: rối nhựa, hết nhựa, nhựa vón cục ở đầu phun (clumping), và in trong không khí (air printing). Ngay khi phát hiện lỗi, hệ thống sẽ tự động tạm dừng máy <b>A2L</b> và gửi hướng dẫn khắc phục từng bước một trực tiếp qua ứng dụng Bambu Handy trên điện thoại của bạn.</p>\n</div>\n\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p><strong>Phát hiện nhựa vón cục tại đầu phun</strong></p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Hiện tượng bào mòn sợi nhựa</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>In trong không khí</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<div>\n<p><strong>Tự động hiệu chuẩn flow dòng nhựa </strong></p>\n\n<h3>Duy trì độ sắc nét hoàn hảo trên từng chi tiết in</h3>\n\n<p>Phần lớn các máy in 3D hiện nay chỉ đo lường lưu lượng nhựa (flow) một lần duy nhất và áp dụng thông số đó cho tất cả các lần in sau. <b>Bambu Lab A2L</b> thì khác — máy thực hiện việc hiệu chuẩn lại mỗi lần bạn bấm máy.</p>\n\n<p>Trước khi bắt đầu bất kỳ lệnh in nào, tính năng <b>Hiệu chuẩn động lực học dòng nhựa (Flow Dynamics Calibration)</b> sẽ đo lường chính xác cách mà sợi nhựa thực tế đi qua đầu phun ngay tại thời điểm đó, với chính cuộn nhựa đó, và xây dựng nên một mô hình phi tuyến tính cho toàn bộ đường dẫn nhựa đùn. Từ hiện tượng mòn đầu phun, độ ẩm của sợi nhựa cho đến việc thay một cuộn nhựa mới hoàn toàn — tất cả đều được máy tính toán và bù trừ kỹ lưỡng trước khi lớp in đầu tiên được đặt xuống.</p>\n</div>\n\n<div>\n<p><strong>Chứng nhận không khí sạch UL </strong></p>\n\n<h3>Tự tin in ấn, an tâm tận hưởng không gian trong lành</h3>\n\n<p><b>Bambu Lab A2L</b> đạt chứng nhận tiêu chuẩn <b>UL 2904</b> về kiểm soát chất lượng không khí trong nhà đối với máy in 3D khi sử dụng cùng các loại nhựa in chính hãng. Các thử nghiệm thực tế với những dòng nhựa cốt lõi của chúng tôi — bao gồm Bambu PLA Basic, PLA Pure và PETG Basic — đều xác nhận mức độ phát thải cực kỳ thấp (ultra-low emissions). Điều này đảm bảo máy A2L hoàn toàn an toàn và thân thiện khi vận hành trong không gian kín hoặc phòng làm việc của bạn.</p>\n</div>\n\n<div>\n<div>\n<p><img src=\"/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-21-5633j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n\n<div>\n<p><strong>Thiết kế tối ưu cho sự yên tĩnh</strong></p>\n\n<h3>In ấn êm ái. Làm việc thoải mái.</h3>\n\n<p><b>Bambu Lab A2L</b> áp dụng công nghệ triệt tiêu tiếng ồn động cơ chủ động (active motor noise cancellation), kết hợp cùng hệ thống thanh dẫn hướng tuyến tính có độ chính xác cao (precision linear rails) và cơ chế tự động điều chỉnh tốc độ quạt thông minh nhằm mang lại một trải nghiệm vận hành mượt mà, liền mạch. Khi kích hoạt <b>Chế độ Im lặng (Silent Mode)</b>, máy hoạt động với độ ồn chỉ <b>49dB</b> — mang lại không gian yên bình như trong một thư viện tĩnh lặng.</p>\n</div>\n\n<div>\n<div>\n<p><img src=\"/images/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-22-5631j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n</div>\n\n<div>\n<p><strong>Kết nối &amp; Bảo mật quyền riêng tư </strong></p>\n\n<h3>Đa dạng phương thức kết nối — Tùy ý bạn lựa chọn</h3>\n\n<p>Máy in của bạn, quyền riêng tư của bạn. Bạn có thể sử dụng giải pháp đám mây <b>Bambu Cloud</b> để tận hưởng khả năng kết nối không giới hạn, điều khiển mượt mà giữa các thiết bị; hoặc dễ dàng chuyển sang <b>Chế độ mạng cục bộ (LAN-only mode)</b> để đảm bảo một trải nghiệm in ấn hoàn toàn bảo mật và độc lập trong mạng nội bộ. Quyền kiểm soát cách thức kết nối hoàn toàn nằm trong tay bạn.</p>\n</div>\n\n<div>&nbsp;</div>\n<h3 class=\"article-body-title\">Thông số kỹ thuật</h3>\n                    <table class=\"table\">\n\t<thead>\n\t\t<tr>\n\t\t\t<td><strong>Danh mục</strong></td>\n\t\t\t<td><strong>Thông số kỹ thuật</strong></td>\n\t\t\t<td><strong>Chi tiết</strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td rowspan=\"3\"><b>Thân máy (Body)</b></td>\n\t\t\t<td>Kích thước vùng in (W×D×H)</td>\n\t\t\t<td>330×320×325 mm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Khung máy (Chassis)</td>\n\t\t\t<td>Nhôm và Thép</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Vỏ ngoài (Outer Frame)</td>\n\t\t\t<td>Nhựa</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td rowspan=\"3\"><b>Kích thước &amp; Trọng lượng</b></td>\n\t\t\t<td>Kích thước vật lý</td>\n\t\t\t<td>544×529×505 mm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Trọng lượng tịnh (Net Weight)</td>\n\t\t\t<td>12,8 kg</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Tổng trọng lượng đóng gói (Gross Weight)</td>\n\t\t\t<td>\n\t\t\t<p>Phiên bản đơn máy A2L: 17.0 kg</p>\n\n\t\t\t<p>Phiên bản A2L AMS Combo: 18.9 kg</p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td rowspan=\"7\"><b>Cụm đầu in (Toolhead)</b></td>\n\t\t\t<td>Bánh răng bộ đùn (Extruder Gear)</td>\n\t\t\t<td>Thép tôi cứng (Hardened Steel)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Đầu phun (Nozzle)</td>\n\t\t\t<td>Thép không gỉ (Stainless Steel)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Nhiệt độ đầu phun tối đa</td>\n\t\t\t<td>300∘C</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Đường kính đầu phun hỗ trợ</td>\n\t\t\t<td>0,2 mm, 0,4 mm, 0,6 mm, 0,8 mm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Bộ cắt sợi nhựa (Filament Cutter)</td>\n\t\t\t<td>Tích hợp sẵn (Built-in)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Đường kính sợi nhựa (Filament Diameter)</td>\n\t\t\t<td>1,75 mm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Động cơ bộ đùn (Extruder Motor)</td>\n\t\t\t<td>Động cơ Servo (Servo Extruder Motor)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td rowspan=\"4\"><b>Bàn nhiệt (Heatbed)</b></td>\n\t\t\t<td>Chất liệu bàn in (Build Plate Material)</td>\n\t\t\t<td>Tấm thép dẻo đàn hồi (Flexible Steel Plate)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Loại bàn in đi kèm</td>\n\t\t\t<td>Tấm PEI nhám (Textured PEI Plate)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Loại bàn in hỗ trợ</td>\n\t\t\t<td>Textured PEI Plate (PEI nhám), Engineering Plate (Bàn in kỹ thuật), Cool Plate SuperTack (Bàn in mát siêu bám)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Nhiệt độ bàn nhiệt tối đa</td>\n\t\t\t<td>80∘C</td>\n\t\t</tr>\n\t</thead>\n</table>",
+    "policy": [
+      "Đổi trả 7 ngày đối với lỗi từ nhà sản xuất",
+      "Freeship COD toàn quốc cho đơn hàng trên 2.000.000đ",
+      "Cam kết sản phẩm chính hãng 100%"
+    ],
+    "related": [
+      "/may-in-3d-flashforge-creator-5-pro-564.html",
+      "/may-in-3d-flashforge-creator-5-563.html"
+    ]
+  },
+  "/may-in-3d-resin-1342p.html": {
+    "kind": "listing",
+    "title": "Máy In 3D Resin",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy in 3D",
+        "href": "/may-in-3d-1329p.html"
+      },
+      {
+        "label": "Máy In 3D Resin",
+        "href": "/may-in-3d-resin-1342p.html"
+      }
+    ],
+    "cards": [
+      "/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-153-77-165mm-566.html",
+      "/may-in-resin-anycubic-photon-p1-max-565.html"
+    ]
+  },
+  "/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-153-77-165mm-566.html": {
+    "kind": "detail",
+    "title": "Máy In 3D Resin Elegoo Mars 5 Ultra 9K LCD 153*77*165mm",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy in 3D",
+        "href": "/may-in-3d-1329p.html"
+      },
+      {
+        "label": "Máy In 3D Resin",
+        "href": "/may-in-3d-resin-1342p.html"
+      },
+      {
+        "label": "Máy In 3D Resin Elegoo Mars 5 Ultra 9K LCD 153*77*165mm",
+        "href": "/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-153-77-165mm-566.html"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Mã SP:",
+        "value": "SP0004"
+      },
+      {
+        "label": "Thương hiệu:",
+        "value": "Elegoo"
+      }
+    ],
+    "summary": "<ul>\n\t<li>Tên Sản Phẩm: MARS 5 Ultra 9K</li>\n\t<li>Hệ thống: EL3D-4.0</li>\n\t<li>Phần mềm Slicer: Chitubox, Tango, Lychee</li>\n\t<li>Công nghệ: LCD</li>\n\t<li>Giao diện điều khiển: Màn hình cảm ứng 3,5 inch</li>\n\t<li>Kết nối: Wifi</li>\n\t<li>Độ dày lớp: 0,01-0,2mm</li>\n\t<li>Tốc độ in: 150 mm/giờ</li>\n\t<li>Độ chính xác trục Z: 0,02mm</li>\n\t<li>Độ phân giải XY: 0,018mm(8520*4320) ( nhỏ nhất thế giới )</li>\n\t<li>Khổ In: 156,36mm(L) *77,76mm(W) *165mm(H)</li>\n\t<li>Nguồn sáng: Đèn tích hợp UV (bước sóng 405nm)</li>\n\t<li>Yêu cầu nguồn: 100-240V 50/60Hz 24V 3A</li>\n\t<li>Kích thước máy in: 22,7cm(L) *22,7cm(W) *44,35cm(H)</li>\n\t<li>Cân nặng: 10,8kg</li>\n\t<li>Thương hiệu: Elegoo</li>\n\t<li>Độ phân giải: 9K</li>\n\t<li>Ứng dụng: Nha Khoa, Kim Hoàn, Mô Hình, Khuôn SX</li>\n</ul>",
+    "price": "8,600,000 đ",
+    "oldPrice": "0",
+    "discount": "0",
+    "gallery": [
+      "/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-15377165mm-2-5682j44.webp",
+      "/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-15377165mm-1-5681j44.webp",
+      "/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-15377165mm-3-5680j44.webp",
+      "/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-15377165mm-4-5679j44.webp",
+      "/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-15377165mm-5-5678j44.webp",
+      "/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-15377165mm-6-5677j44.webp"
+    ],
+    "options": [],
+    "choices": [],
+    "description": "<h3 class=\"article-body-title\">Mô tả chi tiết</h3>\n                    \n<h2 class=\"head-black\">Các tính năng mới của Elegoo Mars 5 Ultra so với Mars 4 Ultra</h2>\n\n<p>Máy In 3D Resin Elegoo Mars 5 Ultra mang đến độ phân giải nhỏ nhất thế giới 18um (9K) với nhiều công nghệ độc quyền tiên tiến kết hợp AI, Cảm biến tự động và nhiều tính năng mới khác</p>\n\n<p><img src=\"/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-15377165mm-1-1-5696j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<h3><strong>Công nghệ nâng hạ khay in </strong></h3>\n\n<div>\n<p>Tự hào với tốc độ cực nhanh lên tới 150mm/h, Mars 5 Ultra bỏ xa các đối thủ cùng phân khúc. Elegoo Mars 5 Ultra Công nghệ nghiên khay in mang tính cách mạng cho phép bóc mô hình nhanh chóng khỏi màng, đảm bảo in nhanh như chớp mà không ảnh hưởng đến chi tiết, độ chính xác hoặc độ tin cậy. Chuyển đổi liền mạch giữa chế độ in nhanh và chậm, mang lại sự linh hoạt và hiệu quả chưa từng có.</p>\n\n<p><img src=\"/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-15377165mm-2-1-5700j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<p><strong>Màn hình LCD đơn sắc 9K 7 inch</strong></p>\n\n<p>Với màn hình LCD đơn sắc 7 inch với độ phân giải cực cao 9K và độ phân giải XY 18μm, Elegoo Mars 5 Ultra đảm bảo tái tạo trung thực mọi chi tiết phức tạp với độ trung thực tuyệt vời và kết cấu ngoạn mục. Với độ đồng đều ánh sáng 92%, nguồn sáng COB tiên tiến đảm bảo kết quả nhất quán, biến tầm nhìn của bạn thành hiện thực với độ chính xác hoàn hảo.</p>\n\n<p><img src=\"/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-15377165mm-3-1-5695j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<p><strong>Tự kiểm tra và cân bằng tự động, Plug-N-Play</strong></p>\n\n<p>Với khả năng tự kiểm tra và tự cân bằng thông minh, Mars 5 Ultra cho phép mọi người đơn giản quá trình in của mình. Không cần phải lo lắng về cài đặt hoặc điều chỉnh phức tạp – chỉ cần mở hộp, bật nguồn và in.</p>\n\n<p><strong>Tự kiểm tra chỉ bằng một cú click chuột</strong><br>\nChỉ cần click chuột, Mars 5 Ultra sẽ tự kiểm tra nhanh chóng để xác nhận xem các thành phần hoạt động bình thường hay không trước khi in. Khi số lần sử dụng của bộ phận Fep Film đạt 60,000 lần, thiết bị sẽ cảnh báo để thay kịp thời.<br>\n*Sau khi thay mới, hãy nhấn vào nút làm mới trên trang tự kiểm tra thiết bị để đặt lại bộ đếm theo cách thủ công.</p>\n\n<p><strong>Tự động cân bằng chỉ với một cú click chuột</strong><br>\nĐiều chỉnh độ chính xác dể dàng chỉ cần một cú click chuột. Nhờ vào cảm biến cơ học thông minh, tấm xây dựng có thể tự động cân bằng chỉ với một cú click chuột đơn giản, giúp người dùng ở mọi cấp độ dù chưa có kinh nghiệm vẫn có thể truy cập in 3D.</p>\n\n<p><img src=\"/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-15377165mm-4-1-5698j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<p><strong>Camera AI – Hoạt động như đôi mắt của bạn</strong></p>\n\n<p>Bạn có thể nói lời tạm biệt với các lỗi in cơ bản gây lãng phí thời gian và tiền bạc vì Camera AI sẽ giúp bạn phát hiện các lỗi này ngay lập tức và hướng dẫn bạn đạt kết quả hoàn hảo. Bạn không bao giờ sợ các vấn đề về lỗi hoặc mô hình cong vênh nữa. Camera Ai sẽ theo dõi từng bước in của mẫu, và ngay lập tức cảnh báo bạn về lỗi để bạn có thể khắc phục ngay lập tức</p>\n\n<p><img src=\"/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-15377165mm-5-1-5697j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<p><strong>Theo dõi quá trình in thời gian thực và chụp ảnh Timelapse</strong></p>\n\n<p>Dễ dàng theo dõi quá trình in ngay lập tức, sửa chữa sự cố và đảm bảo chất lượng in xuất sắc. Quay video nhanh chóng với thời gian tuyệt vời và chia sẻ hành trình sáng tạo của bạn một cách dễ dàng.</p>\n\n<p><img src=\"/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-15377165mm-6-1-5693j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<p><em>*Giá bán không gồm VAT và chi phí chuyển giao công nghệ. Máy được hướng dẫn sử dụng online hoặc trực tiếp tại Công ty Meme 3D miễn phí</em></p>\n\n<h3><strong>Có gì trong hộp Elegoo Mars 5 Ultra?</strong></h3>\n\n<p><img src=\"/images/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-15377165mm-19-5687j44.webp\" loading=\"lazy\" alt=\"\"></p>\n<h3 class=\"article-body-title\">Thông số kỹ thuật</h3>\n                    <table class=\"table\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><strong>KHỐI LƯỢNG XÂY DỰNG</strong></td>\n\t\t\t<td><strong>NGUỒN SÁNG</strong></td>\n\t\t\t<td><strong>MÀN HÌNH HOẠT ĐỘNG</strong></td>\n\t\t\t<td><strong>PHƯƠNG PHÁP TẢN NHIỆT</strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>153,36 x 77,76 x 165 mm³</td>\n\t\t\t<td>Nguồn sáng COB (bước sóng 405nm)</td>\n\t\t\t<td>Màn hình cảm ứng điện dung 4,0 inch</td>\n\t\t\t<td>3 ống dẫn nhiệt bằng đồng + quạt đơn</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><strong>TỐC ĐỘ IN</strong></td>\n\t\t\t<td><strong>KÍCH THƯỚC MÀN HÌNH LCD</strong></td>\n\t\t\t<td><strong>NGÔN NGỮ</strong></td>\n\t\t\t<td><strong>KÍCH THƯỚC</strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>TỐI ĐA 150 mm/giờ</td>\n\t\t\t<td>Màn hình LCD đơn sắc 7 inch 9K</td>\n\t\t\t<td>Tiếng Trung, tiếng Anh, tiếng Nhật, tiếng Hà Lan, tiếng Hàn, tiếng Pháp, tiếng Đức, tiếng Nga, tiếng Ý, tiếng Tây Ban Nha, tiếng Thổ Nhĩ Kỳ, tiếng Bồ Đào Nha</td>\n\t\t\t<td>260 x 268 x 451,5 mm³</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><strong>ĐỘ DÀY LỚP</strong></td>\n\t\t\t<td><strong>BẢO VỆ MÀN HÌNH LCD</strong></td>\n\t\t\t<td><strong>MÁY LỌC KHÔNG KHÍ</strong></td>\n\t\t\t<td><strong>KHỐI LƯỢNG TỊNH</strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>0,01-0,2mm</td>\n\t\t\t<td>Kính cường lực có độ cứng 9H</td>\n\t\t\t<td>Không có kết nối USB, tương thích với máy lọc không khí Mars Mate</td>\n\t\t\t<td>8,8kg</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><strong>ĐỘ PHÂN GIẢI XY</strong></td>\n\t\t\t<td><strong>PHƯƠNG PHÁP KẾT NỐI</strong></td>\n\t\t\t<td><strong>CAC CHƯC NĂNG KHAC</strong></td>\n\t\t\t<td><strong>TRỌNG LƯỢNG THÔ</strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>18×18μm (8520×4320)</td>\n\t\t\t<td>Giao Diện USB &amp; WiFi</td>\n\t\t\t<td>\n\t\t\t<ul>\n\t\t\t\t<li>Công nghệ nhả nghiêng,</li>\n\t\t\t\t<li>Tự động cân bằng bằng một cú nhấp chuột,</li>\n\t\t\t\t<li>Tự kiểm tra &amp; Bảo vệ quá nhiệt,</li>\n\t\t\t\t<li>Camera AI (Phát hiện tấm trống/Phát hiện cong vênh/Giám sát thời gian thực &amp; Ghi tua nhanh thời gian),</li>\n\t\t\t\t<li>Cảm biến cơ học thông minh (Báo động thiếu nhựa/Báo động phát hiện dư lượng /Báo động lỗi cân bằng),</li>\n\t\t\t\t<li>In tiếp tục khi mất điện</li>\n\t\t\t</ul>\n\t\t\t</td>\n\t\t\t<td>10,8kg</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><strong>ĐỘ CHÍNH XÁC CỦA TRỤC Z</strong></td>\n\t\t\t<td><strong>HỆ THỐNG</strong></td>\n\t\t\t<td><strong>NHỰA</strong></td>\n\t\t\t<td>&nbsp;</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>0,02mm</td>\n\t\t\t<td>EL3D-4.0</td>\n\t\t\t<td>Hỗ trợ hầu hết các loại nhựa trên thị trường (có thể giặt bằng nước, tiêu chuẩn, giống ABS, gốc thực vật, v.v.)</td>\n\t\t\t<td>&nbsp;</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><strong>CÔNG NGHỆ IN</strong></td>\n\t\t\t<td><strong>PHẦN MỀM CẮT</strong></td>\n\t\t\t<td><strong>YÊU CẦU ĐIỆN</strong></td>\n\t\t\t<td>&nbsp;</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>MSLA</td>\n\t\t\t<td>Chitubox</td>\n\t\t\t<td>100-240V 50/60Hz 24V 3A</td>\n\t\t\t<td>&nbsp;</td>\n\t\t</tr>\n\t</tbody>\n</table>",
+    "policy": [
+      "Đổi trả 7 ngày đối với lỗi từ nhà sản xuất",
+      "Freeship COD toàn quốc cho đơn hàng trên 2.000.000đ",
+      "Cam kết sản phẩm chính hãng 100%"
+    ],
+    "related": [
+      "/may-in-resin-anycubic-photon-p1-max-565.html"
+    ]
+  },
+  "/may-in-3d-sls-1344p.html": {
+    "kind": "listing",
+    "title": "Máy In 3D SLS",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy in 3D",
+        "href": "/may-in-3d-1329p.html"
+      },
+      {
+        "label": "Máy In 3D SLS",
+        "href": "/may-in-3d-sls-1344p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/may-in-dtf-1338p.html": {
+    "kind": "listing",
+    "title": "Máy in DTF",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy in DTF",
+        "href": "/may-in-dtf-1338p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/may-in-resin-anycubic-photon-p1-max-565.html": {
+    "kind": "detail",
+    "title": "Máy in Resin Anycubic Photon P1 Max",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy in 3D",
+        "href": "/may-in-3d-1329p.html"
+      },
+      {
+        "label": "Máy In 3D Resin",
+        "href": "/may-in-3d-resin-1342p.html"
+      },
+      {
+        "label": "Máy in Resin Anycubic Photon P1 Max",
+        "href": "/may-in-resin-anycubic-photon-p1-max-565.html"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Mã SP:",
+        "value": "SP0003"
+      }
+    ],
+    "summary": "<div>Photon P1 Max được trang bị&nbsp;<b>màn hình LCD 14 inch độ phân giải 12K (11.520 × 8.640 pixel)</b>&nbsp;cùng kích thước điểm ảnh vuông&nbsp;<b>24,8 × 24,8 μm</b>.</div>",
+    "price": "25,596,000 đ",
+    "oldPrice": "0",
+    "discount": "0",
+    "gallery": [
+      "/images/may-in-resin-anycubic-photon-p1-max-1-1-5674j44.webp"
+    ],
+    "options": [],
+    "choices": [],
+    "description": "<h3 class=\"article-body-title\">Mô tả chi tiết</h3>\n                    <h2 class=\"head-black\">Anycubic Photon P1 Max</h2>\n\n<div class=\"row\">\n<div class=\"col-sm-6\">\n<div>\n<div>\n<p><img src=\"/images/may-in-resin-anycubic-photon-p1-max-1-5672j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<div>\n<p><b>Công nghệ tách lớp bằng sóng (Wave Release Technology)</b></p>\n</div>\n</div>\n</div>\n\n<div class=\"col-sm-6\">\n<div>\n<div>\n<p><img src=\"/images/may-in-resin-anycubic-photon-p1-max-2-5671j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<div>\n<p><b>Thể tích in siêu lớn 18,3 lít </b></p>\n</div>\n</div>\n</div>\n\n<div class=\"col-sm-6\">\n<div>\n<div>\n<p><img src=\"/images/may-in-resin-anycubic-photon-p1-max-3-5670j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<div>\n<p><b>Độ đồng đều ánh sáng lên đến 92%</b></p>\n</div>\n</div>\n</div>\n\n<div class=\"col-sm-6\">\n<div>\n<div>\n<p><img src=\"/images/may-in-resin-anycubic-photon-p1-max-4-5675j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<div>\n<p><b>Bàn in thép được mài phẳng chính xác</b></p>\n</div>\n</div>\n</div>\n\n<div class=\"col-sm-6\">\n<div>\n<div>\n<p><img src=\"/images/may-in-resin-anycubic-photon-p1-max-5-5676j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<div>\n<p><b>Được thiết kế để xử lý nhựa resin có độ nhớt lên đến 8.000 cps</b></p>\n</div>\n</div>\n</div>\n\n<div class=\"col-sm-6\">\n<div>\n<div>\n<p><img src=\"/images/may-in-resin-anycubic-photon-p1-max-6-5673j44.webp\" loading=\"lazy\" alt=\"\"></p>\n</div>\n\n<div>\n<p><b>Trợ lý in thông minh</b></p>\n</div>\n</div>\n</div>\n</div>\n\n<div></div>\n\n<div>&nbsp;</div>\n<h3 class=\"article-body-title\">Thông số kỹ thuật</h3>\n                    <table class=\"table\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><b>Thông số</b></td>\n\t\t\t<td><b>Photon P1 Max</b></td>\n\t\t\t<td><b>Photon P1</b></td>\n\t\t\t<td><b>Photon Mono M7 Max</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Tên sản phẩm</b></td>\n\t\t\t<td>Photon P1 Max</td>\n\t\t\t<td>Photon P1</td>\n\t\t\t<td>Photon Mono M7 Max</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Độ phân giải in</b></td>\n\t\t\t<td>Màn hình 14 inch 12K</td>\n\t\t\t<td>Màn hình 10,1 inch 14K</td>\n\t\t\t<td>Màn hình 13,6 inch 7K</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Kích thước vùng in (Dài × Rộng × Cao)</b></td>\n\t\t\t<td>285,5 × 214 × 300 mm</td>\n\t\t\t<td>223 × 126 × 230 mm</td>\n\t\t\t<td>298 × 164 × 300 mm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Thể tích in</b></td>\n\t\t\t<td>18,3 L</td>\n\t\t\t<td>6,5 L</td>\n\t\t\t<td>14,7 L</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Độ chính xác XY</b></td>\n\t\t\t<td>24,8 × 24,8 μm</td>\n\t\t\t<td>16,8 × 24,8 μm</td>\n\t\t\t<td>46 × 46 μm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Nguồn sáng</b></td>\n\t\t\t<td>COB + Fresnel + Mask</td>\n\t\t\t<td>COB + Fresnel + Mask</td>\n\t\t\t<td>COB + Fresnel</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Cân bằng bàn in</b></td>\n\t\t\t<td>Tự động cân bằng 3.0 (có phản hồi kết quả cân bằng)</td>\n\t\t\t<td>Tự động cân bằng 3.0 (có phản hồi kết quả cân bằng)</td>\n\t\t\t<td>Cân bằng thủ công (điều chỉnh 4 điểm)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Hệ thống truyền động trục Z</b></td>\n\t\t\t<td>Vít me bi cấp C7</td>\n\t\t\t<td>Vít me bi cấp C7</td>\n\t\t\t<td>Vít me chữ T</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Dung tích khay chứa resin</b></td>\n\t\t\t<td>1.900 ml</td>\n\t\t\t<td>1.000 ml</td>\n\t\t\t<td>1.300 ml</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Điều khiển từ xa</b></td>\n\t\t\t<td>Ứng dụng APP + giám sát qua camera</td>\n\t\t\t<td>Ứng dụng APP + giám sát qua camera</td>\n\t\t\t<td>Ứng dụng APP + giám sát qua camera</td>\n\t\t</tr>\n\t</tbody>\n</table>",
+    "policy": [
+      "Đổi trả 7 ngày đối với lỗi từ nhà sản xuất",
+      "Freeship COD toàn quốc cho đơn hàng trên 2.000.000đ",
+      "Cam kết sản phẩm chính hãng 100%"
+    ],
+    "related": [
+      "/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-153-77-165mm-566.html"
+    ]
+  },
+  "/may-in-uv-1339p.html": {
+    "kind": "listing",
+    "title": "Máy In UV",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy In UV",
+        "href": "/may-in-uv-1339p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/may-khac-laser-1335p.html": {
+    "kind": "listing",
+    "title": "Máy khắc Laser",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy khắc Laser",
+        "href": "/may-khac-laser-1335p.html"
+      }
+    ],
+    "cards": [
+      "/may-khac-laser-elegoo-phecda-574.html"
+    ]
+  },
+  "/may-quet-3d-1331p.html": {
+    "kind": "listing",
+    "title": "Máy quét 3D",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy quét 3D",
+        "href": "/may-quet-3d-1331p.html"
+      }
+    ],
+    "cards": [
+      "/may-quet-3d-revopoint-pop-3-572.html",
+      "/may-quet-3d-revopoint-range-571.html"
+    ]
+  },
+  "/may-quet-3d-cong-nghiep-1356p.html": {
+    "kind": "listing",
+    "title": "Máy Quét 3D Công Nghiệp",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy quét 3D",
+        "href": "/may-quet-3d-1331p.html"
+      },
+      {
+        "label": "Máy Quét 3D Công Nghiệp",
+        "href": "/may-quet-3d-cong-nghiep-1356p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/may-quet-3d-gia-re-1357p.html": {
+    "kind": "listing",
+    "title": "Máy Quét 3D Giá Rẻ",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy quét 3D",
+        "href": "/may-quet-3d-1331p.html"
+      },
+      {
+        "label": "Máy Quét 3D Giá Rẻ",
+        "href": "/may-quet-3d-gia-re-1357p.html"
+      }
+    ],
+    "cards": [
+      "/may-quet-3d-revopoint-pop-3-572.html",
+      "/may-quet-3d-revopoint-range-571.html"
+    ]
+  },
+  "/may-rua-say-uv-1346p.html": {
+    "kind": "listing",
+    "title": "Máy Rửa Sấy UV",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy in 3D",
+        "href": "/may-in-3d-1329p.html"
+      },
+      {
+        "label": "Máy Rửa Sấy UV",
+        "href": "/may-rua-say-uv-1346p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/may-say-nhua-fdm-1345p.html": {
+    "kind": "listing",
+    "title": "Máy sấy nhựa FDM",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy in 3D",
+        "href": "/may-in-3d-1329p.html"
+      },
+      {
+        "label": "Máy sấy nhựa FDM",
+        "href": "/may-say-nhua-fdm-1345p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/nang-cap-dien-tu-1364p.html": {
+    "kind": "listing",
+    "title": "Nâng Cấp Điện Từ",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Phụ Kiện Máy In 3D",
+        "href": "/phu-kien-may-in-3d-1332p.html"
+      },
+      {
+        "label": "Nâng Cấp Điện Từ",
+        "href": "/nang-cap-dien-tu-1364p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/nang-cap-do-dun-1365p.html": {
+    "kind": "listing",
+    "title": "Nâng Cấp Độ Đùn",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Phụ Kiện Máy In 3D",
+        "href": "/phu-kien-may-in-3d-1332p.html"
+      },
+      {
+        "label": "Nâng Cấp Độ Đùn",
+        "href": "/nang-cap-do-dun-1365p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/nhua-in-3d-1330p.html": {
+    "kind": "listing",
+    "title": "Nhựa In 3D",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      }
+    ],
+    "cards": [
+      "/nhua-in-3d-tpu-r3d-573.html",
+      "/nhua-in-3d-abs-r3d-570.html",
+      "/pla-elegoo-nhua-cuon-in-3d-569.html",
+      "/pla-r3d-nhua-cuon-in-3d-568.html",
+      "/bambu-lab-petg-translucent-nhua-cuon-in-3d-567.html"
+    ]
+  },
+  "/nhua-in-3d-abs-asa-1350p.html": {
+    "kind": "listing",
+    "title": "Nhựa In 3D ABS/ASA",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      },
+      {
+        "label": "Nhựa In 3D ABS/ASA",
+        "href": "/nhua-in-3d-abs-asa-1350p.html"
+      }
+    ],
+    "cards": [
+      "/nhua-in-3d-abs-r3d-570.html"
+    ]
+  },
+  "/nhua-in-3d-abs-r3d-570.html": {
+    "kind": "detail",
+    "title": "Nhựa In 3D ABS R3D",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      },
+      {
+        "label": "Nhựa In 3D ABS/ASA",
+        "href": "/nhua-in-3d-abs-asa-1350p.html"
+      },
+      {
+        "label": "Nhựa In 3D ABS R3D",
+        "href": "/nhua-in-3d-abs-r3d-570.html"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Mã SP:",
+        "value": "SP0007"
+      }
+    ],
+    "summary": "<ul>\n\t<li>Mật độ: 1.065 g/cm³</li>\n\t<li>Chỉ số chảy (MFI): 4.4 g/10 phút</li>\n\t<li>Độ dẻo (độ bền kéo – hướng XY): 31 MPa</li>\n\t<li>Độ bền (độ bền uốn – hướng XY): 54.7 MPa</li>\n\t<li>Độ cứng (mô đun uốn – hướng XY): 2250 MPa</li>\n\t<li>Độ bám dính lớp (độ bền va đập – hướng Z, có khía): 17 kJ/m²</li>\n\t<li>Khả năng chịu nhiệt dài hạn (nhiệt độ biến dạng nhiệt): 78.4°C</li>\n\t<li>Khả năng chịu nhiệt ngắn hạn (nhiệt độ hóa mềm Vicat): 90°C</li>\n</ul>",
+    "price": "180,000 đ",
+    "oldPrice": "0",
+    "discount": "0",
+    "gallery": [
+      "/images/nhua-in-3d-abs-r3d-1-5776j44.webp",
+      "/images/nhua-in-3d-abs-r3d-2-5775j44.webp"
+    ],
+    "options": [
+      {
+        "label": "Chọn màu",
+        "values": [
+          {
+            "id": "312",
+            "label": "Đen",
+            "image": "/images/nhua-in-3d-abs-r3d-1-5776j44.webp"
+          },
+          {
+            "id": "313",
+            "label": "Trắng",
+            "image": "/images/nhua-in-3d-abs-r3d-2-5775j44.webp"
+          }
+        ]
+      },
+      {
+        "label": "Trọng lượng",
+        "values": [
+          {
+            "id": "329",
+            "label": "800g",
+            "image": ""
+          }
+        ]
+      }
+    ],
+    "choices": [
+      {
+        "ids": [
+          "313",
+          "329"
+        ],
+        "image": "/images/nhua-in-3d-abs-r3d-2-5775j44.webp",
+        "images": [
+          "/images/nhua-in-3d-abs-r3d-2-5775j44.webp"
+        ],
+        "price": 180000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "312",
+          "329"
+        ],
+        "image": "/images/nhua-in-3d-abs-r3d-1-5776j44.webp",
+        "images": [
+          "/images/nhua-in-3d-abs-r3d-1-5776j44.webp"
+        ],
+        "price": 180000,
+        "oldPrice": 0,
+        "default": true
+      }
+    ],
+    "description": "<h3 class=\"article-body-title\">Mô tả chi tiết</h3>\n                    \n<h1><b>Nhựa In 3D </b><b>ABS </b><b>R3D Độ Bền Cao</b></h1>\n\n<p>Sợi nhựa ABS R3D là dòng vật liệu in 3D nổi bật nhờ độ bền cao, khả năng chống mài mòn tốt và độ ổn định kích thước vượt trội. Đây là lựa chọn lý tưởng cho các ứng dụng yêu cầu tính kỹ thuật và độ chính xác cao. Với đặc tính hóa học ổn định, filament ABS R3D đặc biệt phù hợp trong các dự án in 3D công nghiệp, nơi độ bền và độ tin cậy luôn được đặt lên hàng đầu.</p>\n\n<p>Nhờ khả năng chịu lực và chống va đập ấn tượng, nhựa ABS R3D giúp tạo ra các chi tiết cơ khí, linh kiện kỹ thuật và nguyên mẫu (prototype) có độ bền cao. R3D cũng cung cấp filament ABS với nhiều màu sắc nổi bật, giúp tăng tính thẩm mỹ cho các mẫu in từ chi tiết kỹ thuật đến các sản phẩm trưng bày.</p>\n\n<p><img src=\"/images/nhua-in-3d-abs-r3d-1-1-5772j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<h2 class=\"head-black\"><b>Ưu điểm nhựa R3D ABS</b></h2>\n\n<p>Một ưu điểm nổi bật của nhựa ABS in 3D là khả năng chịu nhiệt tốt, duy trì độ ổn định khi làm việc trong môi trường có nhiệt độ thay đổi. Điều này giúp ABS trở thành lựa chọn phù hợp cho các sản phẩm sử dụng ngoài trời hoặc trong môi trường công nghiệp.</p>\n\n<p>Ngoài ra, ABS còn dễ dàng xử lý sau in như làm mịn bề mặt bằng hơi acetone hoặc mạ crom, tạo hiệu ứng bóng đẹp và chuyên nghiệp. Nhờ đó, vật liệu này không chỉ được ứng dụng trong lĩnh vực kỹ thuật mà còn phổ biến trong sản xuất đồ chơi, vật dụng trang trí và vỏ thiết bị điện tử.</p>\n\n<p><img src=\"/images/nhua-in-3d-abs-r3d-2-1-5773j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<p><img src=\"/images/nhua-in-3d-abs-r3d-3-5770j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<p><img src=\"/images/nhua-in-3d-abs-r3d-4-5774j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<p><img src=\"/images/nhua-in-3d-abs-r3d-5-5771j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<p><img src=\"/images/nhua-in-3d-abs-r3d-6-5768j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<p><img src=\"/images/nhua-in-3d-abs-r3d-7-5769j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<h2 class=\"head-black\">&nbsp;</h2>\n\n<div>&nbsp;</div>\n<h3 class=\"article-body-title\">Thông số kỹ thuật</h3>\n                    <table class=\"table\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><b>Thông số</b></td>\n\t\t\t<td><b>Chi tiết</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Có cần sấy khô trước khi in</td>\n\t\t\t<td>Cần sấy khô</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Nhiệt độ sấy</td>\n\t\t\t<td>80°C trong 8 giờ</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Tương thích AMS</td>\n\t\t\t<td>Có</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Kích thước / Chất liệu đầu phun</td>\n\t\t\t<td>0.2-0.8 mm / Đồng, thép cứng</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Có cần buồng kín</td>\n\t\t\t<td>Không</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Tốc độ in</td>\n\t\t\t<td>&lt; 500 mm/s</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Quạt làm mát</td>\n\t\t\t<td>10–50%</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Nhiệt độ đầu phun</td>\n\t\t\t<td>230-270°C</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Nhiệt độ bàn nhiệt</td>\n\t\t\t<td>95-110°C</td>\n\t\t</tr>\n\t</tbody>\n</table>",
+    "policy": [
+      "Đổi trả 7 ngày đối với lỗi từ nhà sản xuất",
+      "Freeship COD toàn quốc cho đơn hàng trên 2.000.000đ",
+      "Cam kết sản phẩm chính hãng 100%"
+    ],
+    "related": []
+  },
+  "/nhua-in-3d-pa-pet-1353p.html": {
+    "kind": "listing",
+    "title": "Nhựa In 3D PA/PET",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      },
+      {
+        "label": "Nhựa In 3D PA/PET",
+        "href": "/nhua-in-3d-pa-pet-1353p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/nhua-in-3d-pc-1352p.html": {
+    "kind": "listing",
+    "title": "Nhựa In 3D PC",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      },
+      {
+        "label": "Nhựa In 3D PC",
+        "href": "/nhua-in-3d-pc-1352p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/nhua-in-3d-petg-1349p.html": {
+    "kind": "listing",
+    "title": "Nhựa In 3D PETG",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      },
+      {
+        "label": "Nhựa In 3D PETG",
+        "href": "/nhua-in-3d-petg-1349p.html"
+      }
+    ],
+    "cards": [
+      "/bambu-lab-petg-translucent-nhua-cuon-in-3d-567.html"
+    ]
+  },
+  "/nhua-in-3d-pla-1348p.html": {
+    "kind": "listing",
+    "title": "Nhựa In 3D PLA",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      },
+      {
+        "label": "Nhựa In 3D PLA",
+        "href": "/nhua-in-3d-pla-1348p.html"
+      }
+    ],
+    "cards": [
+      "/pla-elegoo-nhua-cuon-in-3d-569.html",
+      "/pla-r3d-nhua-cuon-in-3d-568.html"
+    ]
+  },
+  "/nhua-in-3d-pps-1354p.html": {
+    "kind": "listing",
+    "title": "Nhựa In 3D PPS",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      },
+      {
+        "label": "Nhựa In 3D PPS",
+        "href": "/nhua-in-3d-pps-1354p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/nhua-in-3d-resin-lcd-dlp-1347p.html": {
+    "kind": "listing",
+    "title": "Nhựa In 3D Resin LCD-DLP",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      },
+      {
+        "label": "Nhựa In 3D Resin LCD-DLP",
+        "href": "/nhua-in-3d-resin-lcd-dlp-1347p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/nhua-in-3d-support-1355p.html": {
+    "kind": "listing",
+    "title": "Nhựa In 3D SUPPORT",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      },
+      {
+        "label": "Nhựa In 3D SUPPORT",
+        "href": "/nhua-in-3d-support-1355p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/nhua-in-3d-tpu-1351p.html": {
+    "kind": "listing",
+    "title": "Nhựa In 3D TPU",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      },
+      {
+        "label": "Nhựa In 3D TPU",
+        "href": "/nhua-in-3d-tpu-1351p.html"
+      }
+    ],
+    "cards": [
+      "/nhua-in-3d-tpu-r3d-573.html"
+    ]
+  },
+  "/nhua-in-3d-tpu-r3d-573.html": {
+    "kind": "detail",
+    "title": "Nhựa In 3D TPU R3D",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      },
+      {
+        "label": "Nhựa In 3D TPU",
+        "href": "/nhua-in-3d-tpu-1351p.html"
+      },
+      {
+        "label": "Nhựa In 3D TPU R3D",
+        "href": "/nhua-in-3d-tpu-r3d-573.html"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Mã SP:",
+        "value": "SP0012"
+      }
+    ],
+    "summary": "",
+    "price": "400,000 đ",
+    "oldPrice": "0",
+    "discount": "0",
+    "gallery": [
+      "/images/nhua-in-3d-tpu-r3d-1-5793j44.webp",
+      "/images/nhua-in-3d-tpu-r3d-2-5791j44.webp"
+    ],
+    "options": [
+      {
+        "label": "Chọn màu",
+        "values": [
+          {
+            "id": "312",
+            "label": "Đen",
+            "image": "/images/nhua-in-3d-tpu-r3d-2-5791j44.webp"
+          },
+          {
+            "id": "313",
+            "label": "Trắng",
+            "image": "/images/nhua-in-3d-tpu-r3d-1-5793j44.webp"
+          }
+        ]
+      },
+      {
+        "label": "Trọng lượng",
+        "values": [
+          {
+            "id": "295",
+            "label": "1KG",
+            "image": ""
+          }
+        ]
+      }
+    ],
+    "choices": [
+      {
+        "ids": [
+          "312",
+          "295"
+        ],
+        "image": "/images/nhua-in-3d-tpu-r3d-2-5791j44.webp",
+        "images": [
+          "/images/nhua-in-3d-tpu-r3d-2-5791j44.webp"
+        ],
+        "price": 400000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "313",
+          "295"
+        ],
+        "image": "/images/nhua-in-3d-tpu-r3d-1-5793j44.webp",
+        "images": [
+          "/images/nhua-in-3d-tpu-r3d-1-5793j44.webp"
+        ],
+        "price": 400000,
+        "oldPrice": 0,
+        "default": true
+      }
+    ],
+    "description": "<h3 class=\"article-body-title\">Mô tả chi tiết</h3>\n                    \n<h2 class=\"head-black\"><b>Nhựa In 3D FDM TPU R3D 95A</b></h2>\n\n<p>Polyurethane nhiệt dẻo (TPU) là một loại nhựa nhiệt dẻo có tính linh hoạt cao và khả năng chống mài mòn tốt. Vật liệu này được sử dụng rộng rãi trong nhiều quy trình sản xuất cho cả ứng dụng tiêu dùng và công nghiệp. Các chi tiết in 3D bằng TPU có độ bền cao và có thể chịu được nhiệt độ môi trường lên đến 80°C. Sợi in R3D TPU nổi bật với độ dẻo cực cao, khả năng kháng lực tốt và độ đàn hồi cực cao.</p>\n\n<p><img src=\"/images/nhua-in-3d-tpu-r3d-1-1-5795j44.webp\" loading=\"lazy\" alt=\"\"><img src=\"/images/nhua-in-3d-tpu-r3d-2-1-5789j44.webp\" loading=\"lazy\" alt=\"\"><img src=\"/images/nhua-in-3d-tpu-r3d-3-5790j44.webp\" loading=\"lazy\" alt=\"\"><img src=\"/images/nhua-in-3d-tpu-r3d-4-5792j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<p><img src=\"/images/nhua-in-3d-tpu-r3d-5-5796j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<p><img src=\"/images/nhua-in-3d-tpu-r3d-6-5794j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<h2 class=\"head-black\"><b>Ưu điểm nổi bật của nhựa TPU </b><b>R3D </b></h2>\n\n<p>Ưu điểm nổi bật của dòng nhựa này chính là độ giãn dài có thể lên đến 450%, cho phép các mẫu in 3D có thể co giãn và uốn cong liên tục mà không lo bị biến dạng hay đứt gãy. Bên cạnh đó, nhờ khả năng bám dính lớp (layer adhesion) cực tốt và chỉ số chảy nhựa ổn định, R3D TPU giúp giảm thiểu tối đa hiện tượng tưa sợi (stringing), tạo ra bề mặt hoàn thiện mịn màng và chịu được va đập mạnh trong các điều kiện khắc nghiệt.</p>\n\n<p><img src=\"/images/nhua-in-3d-tpu-r3d-7-5797j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<h2 class=\"head-black\">&nbsp;</h2>\n\n<div>&nbsp;</div>\n<h3 class=\"article-body-title\">Thông số kỹ thuật</h3>\n                    <div>\n<table class=\"table\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><b>Thông số kỹ thuật</b></td>\n\t\t\t<td><b>Chi tiết</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Kích thước (Dimensions)</b></td>\n\t\t\t<td>• Đường kính sợi: <b>1,75 mm</b>\n\t\t\t<p>• Dung sai: <b>± 0,02 mm</b></p>\n\n\t\t\t<p>• Chiều dài mỗi cuộn: <b>265 m</b></p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Đặc tính Nhiệt (Thermal)</b></td>\n\t\t\t<td>• Nhiệt độ in: <b>210 – 230°C</b>\n\t\t\t<p>• Nhiệt độ bàn nhiệt: <b>45 – 60°C</b></p>\n\n\t\t\t<p>• Nhiệt độ biến dạng nhiệt: <b>(N/A)</b></p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Đặc tính Vật lý (Physical)</b></td>\n\t\t\t<td>• Trọng lượng riêng (Density): <b>1,21 g/cm³</b>\n\t\t\t<p>• Chỉ số chảy (MFR): <b>1,2 g/10 phút</b></p>\n\n\t\t\t<p>• Độ bền kéo (Mẫu in 100% Infill): <b>≥ 16 MPa</b></p>\n\n\t\t\t<p>• Độ bền kéo (Mẫu đúc áp lực): <b>≥ 28 MPa</b></p>\n\n\t\t\t<p>• Độ giãn dài khi đứt: <b>450%</b></p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Đóng gói (Packing)</b></td>\n\t\t\t<td>• Phương pháp: <b>Hút chân không + Túi chống ẩm</b>\n\t\t\t<p>• Trọng lượng tịnh: <b>800g</b> (Tổng trọng lượng: 1185g)</p>\n\n\t\t\t<p>• Kích thước hộp màu: <b>21 × 21 × 6,5 cm</b></p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Bảo quản (Storage)</b></td>\n\t\t\t<td>• Điều kiện: Nơi khô ráo, kín khí, tránh ẩm.\n\t\t\t<p>• Lưu ý: Với độ giãn dài 450%, đây là nhựa dẻo, cần kiểm tra hệ thống đùn (extruder) để tránh kẹt nhựa.</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n</div>",
+    "policy": [
+      "Đổi trả 7 ngày đối với lỗi từ nhà sản xuất",
+      "Freeship COD toàn quốc cho đơn hàng trên 2.000.000đ",
+      "Cam kết sản phẩm chính hãng 100%"
+    ],
+    "related": []
+  },
+  "/phan-mem-quet-3d-1361p.html": {
+    "kind": "listing",
+    "title": "Phần Mềm Quét 3d",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy quét 3D",
+        "href": "/may-quet-3d-1331p.html"
+      },
+      {
+        "label": "Phần Mềm Quét 3d",
+        "href": "/phan-mem-quet-3d-1361p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/phu-kien-may-in-3d-1332p.html": {
+    "kind": "listing",
+    "title": "Phụ Kiện Máy In 3D",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Phụ Kiện Máy In 3D",
+        "href": "/phu-kien-may-in-3d-1332p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/phu-kien-may-khac-cat-laser-1337p.html": {
+    "kind": "listing",
+    "title": "Phụ Kiện Máy Khắc Cắt Laser",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Phụ Kiện Máy Khắc Cắt Laser",
+        "href": "/phu-kien-may-khac-cat-laser-1337p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/phu-kien-may-quet-3d-1360p.html": {
+    "kind": "listing",
+    "title": "Phụ Kiện Máy Quét 3D",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy quét 3D",
+        "href": "/may-quet-3d-1331p.html"
+      },
+      {
+        "label": "Phụ Kiện Máy Quét 3D",
+        "href": "/phu-kien-may-quet-3d-1360p.html"
+      }
+    ],
+    "cards": []
+  },
+  "/pla-elegoo-nhua-cuon-in-3d-569.html": {
+    "kind": "detail",
+    "title": "PLA Elegoo Nhựa Cuộn In 3D",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      },
+      {
+        "label": "Nhựa In 3D PLA",
+        "href": "/nhua-in-3d-pla-1348p.html"
+      },
+      {
+        "label": "PLA Elegoo Nhựa Cuộn In 3D",
+        "href": "/pla-elegoo-nhua-cuon-in-3d-569.html"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Mã SP:",
+        "value": "SP0006"
+      }
+    ],
+    "summary": "",
+    "price": "500,000 đ",
+    "oldPrice": "0",
+    "discount": "0",
+    "gallery": [
+      "/images/pla-elegoo-nhua-cuon-in-3d-10-5762j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-9-5761j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-11-5760j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-12-5759j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-13-5758j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-15-5757j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-1-5756j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-3-5755j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-2-5754j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-4-5753j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-5-5752j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-6-5751j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-7-5750j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-8-5749j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-18-5748j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-16-5747j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-14-5746j44.webp",
+      "/images/pla-elegoo-nhua-cuon-in-3d-17-5745j44.webp"
+    ],
+    "options": [
+      {
+        "label": "Chọn màu",
+        "values": [
+          {
+            "id": "306",
+            "label": "Màu Trong suốt",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-6-5751j44.webp"
+          },
+          {
+            "id": "312",
+            "label": "Đen",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-17-5745j44.webp"
+          },
+          {
+            "id": "313",
+            "label": "Trắng",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-5-5752j44.webp"
+          },
+          {
+            "id": "314",
+            "label": "Xám",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-14-5746j44.webp"
+          },
+          {
+            "id": "315",
+            "label": "Be",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-18-5748j44.webp"
+          },
+          {
+            "id": "316",
+            "label": "Cam",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-1-5756j44.webp"
+          },
+          {
+            "id": "317",
+            "label": "Đỏ",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-10-5762j44.webp"
+          },
+          {
+            "id": "318",
+            "label": "Giả đá",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-2-5754j44.webp"
+          },
+          {
+            "id": "319",
+            "label": "Gỗ",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-16-5747j44.webp"
+          },
+          {
+            "id": "320",
+            "label": "Hồng",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-12-5759j44.webp"
+          },
+          {
+            "id": "321",
+            "label": "Nâu",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-3-5755j44.webp"
+          },
+          {
+            "id": "322",
+            "label": "Tím Purple",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-11-5760j44.webp"
+          },
+          {
+            "id": "323",
+            "label": "Vàng",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-4-5753j44.webp"
+          },
+          {
+            "id": "324",
+            "label": "Xám Không Gian",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-7-5750j44.webp"
+          },
+          {
+            "id": "325",
+            "label": "Xanh Da Trời",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-8-5749j44.webp"
+          },
+          {
+            "id": "326",
+            "label": "Xanh Dương Đậm",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-15-5757j44.webp"
+          },
+          {
+            "id": "327",
+            "label": "Xanh Lá Biển",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-9-5761j44.webp"
+          },
+          {
+            "id": "328",
+            "label": "Xanh Lá Nhạt Neon",
+            "image": "/images/pla-elegoo-nhua-cuon-in-3d-13-5758j44.webp"
+          }
+        ]
+      },
+      {
+        "label": "Trọng lượng",
+        "values": [
+          {
+            "id": "295",
+            "label": "1KG",
+            "image": ""
+          }
+        ]
+      }
+    ],
+    "choices": [
+      {
+        "ids": [
+          "317",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-10-5762j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-10-5762j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": true
+      },
+      {
+        "ids": [
+          "327",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-9-5761j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-9-5761j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "322",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-11-5760j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-11-5760j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "320",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-12-5759j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-12-5759j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "328",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-13-5758j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-13-5758j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "326",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-15-5757j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-15-5757j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "316",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-1-5756j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-1-5756j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "321",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-3-5755j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-3-5755j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "318",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-2-5754j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-2-5754j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "323",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-4-5753j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-4-5753j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "313",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-5-5752j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-5-5752j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "306",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-6-5751j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-6-5751j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "324",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-7-5750j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-7-5750j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "325",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-8-5749j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-8-5749j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "315",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-18-5748j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-18-5748j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "319",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-16-5747j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-16-5747j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "314",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-14-5746j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-14-5746j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "312",
+          "295"
+        ],
+        "image": "/images/pla-elegoo-nhua-cuon-in-3d-17-5745j44.webp",
+        "images": [
+          "/images/pla-elegoo-nhua-cuon-in-3d-17-5745j44.webp"
+        ],
+        "price": 500000,
+        "oldPrice": 0,
+        "default": false
+      }
+    ],
+    "description": "<h3 class=\"article-body-title\">Mô tả chi tiết</h3>\n                    \n<h2 class=\"head-black\"><strong>Nhựa PLA Elegoo Với 18 Màu Khác Nhau</strong></h2>\n\n<p>Bắt đầu từ tháng 5/2025 để thêm nhiều lựa chọn màu sắc. Meme 3D cung cấp thêm các dòng nhựa PLA của hãng Elegoo với 18 màu giá vẫn không đổi so với nhựa PLA của hãng Jamghe.</p>\n\n<p><img src=\"/images/pla-elegoo-nhua-cuon-in-3d-1-1-5766j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<div>\n<table class=\"table\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<h3><b>Liên kết lớp chắc chắn</b></h3>\n\n\t\t\t<p>Được sản xuất từ <b>nhựa PLA Elegoo</b> chất lượng cao, một vật liệu nhựa nhiệt dẻo (thermoplastic) phổ biến với nhiệt độ nóng chảy thấp, ít cong vênh và co ngót, dễ in, không mùi trong quá trình in và mang lại bề mặt hoàn thiện nhẵn mịn.</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p><img src=\"/images/pla-elegoo-nhua-cuon-in-3d-2-1-5767j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p><img src=\"/images/pla-elegoo-nhua-cuon-in-3d-3-1-5765j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<h3><b>Kích thước chính xác &amp; nhất quán</b></h3>\n\n\t\t\t<p>Dung sai nghiêm ngặt đảm bảo kích thước ổn định của sợi <b>nhựa PLA Elegoo</b> 1.75mm, giúp quá trình in mượt mà và ổn định hơn, với độ chính xác kích thước +/- 0.02 mm. Giảm thiểu tắc nghẽn vòi phun, tăng tỷ lệ in thành công.</p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<h3><b>Không rối &amp; Cuộn gọn gàng</b></h3>\n\n\t\t\t<p>Quá trình quấn sợi hoàn toàn bằng máy kết hợp với kiểm tra thủ công nghiêm ngặt đảm bảo sợi <b>nhựa PLA Elegoo</b> được sắp xếp gọn gàng trên cuộn để tránh tình trạng rối sợi. Để thân thiện với môi trường hơn, <b>nhựa PLA Elegoo</b> của chúng tôi được đóng trên cuộn giấy carton, loại vật liệu phân hủy nhanh hơn cuộn nhựa. Ngoài ra, có ba lỗ để theo dõi lượng sợi còn lại và thay thế kịp thời.</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p><img src=\"/images/pla-elegoo-nhua-cuon-in-3d-4-1-5764j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p><img src=\"/images/pla-elegoo-nhua-cuon-in-3d-5-1-5763j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<h3><b>Tương thích rộng rãi</b></h3>\n\n\t\t\t<p>Tương thích phổ biến với hầu hết các máy in 3D FDM 1.75mm phổ biến trên thị trường nhờ hiệu suất cao và độ chính xác kích thước +/- 0.02mm của <b>nhựa PLA Elegoo</b>.</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n</div>\n\n<h2 class=\"head-black\">&nbsp;</h2>\n<h3 class=\"article-body-title\">Thông số kỹ thuật</h3>\n                    <p><b>Cài đặt in khuyến nghị</b></p>\n\n<ul>\n\t<li><b>Cài đặt sấy khô trước khi in:</b> 55 ± 5 °C</li>\n\t<li><b>Nhiệt độ và độ ẩm in:</b> ≤ 50 °C, ≤ 20% RH (Được niêm phong với chất hút ẩm)</li>\n\t<li><b>Nhiệt độ vòi phun (Nozzle Temperature):</b> 190 – 230 °C</li>\n\t<li><b>Nhiệt độ bàn in (Bed Temperature):</b> (Thay đổi tùy theo loại máy in và mặt bàn) 35 – 65 °C</li>\n\t<li><b>Loại mặt bàn:</b> Tấm PEI vân (Textured PEI Plate) hoặc các loại tấm khác</li>\n\t<li><b>Tốc độ in:</b> &lt; 300 mm/s</li>\n</ul>\n\n<p><b>Tính chất vật lý</b></p>\n\n<ul>\n\t<li><b>Tỷ trọng (Density):</b> 1.26 g/cm³</li>\n\t<li><b>Nhiệt độ nóng chảy (Melting Temperature):</b> 158 °C</li>\n\t<li><b>Nhiệt độ hóa mềm Vicat (Vicat Softening Temperature):</b> 62 °C</li>\n\t<li><b>Nhiệt độ biến dạng do nhiệt (Heat Deflection Temperature):</b> 57 °C</li>\n</ul>\n\n<p><b>Tính chất cơ học</b></p>\n\n<ul>\n\t<li><b>Độ bền kéo – XY (Tensile Strength – XY):</b> 38 ± 3 MPa</li>\n\t<li><b>Tỷ lệ giãn dài khi đứt – XY (Breaking Elongation Rate – XY):</b> 10.5% ± 2.1%</li>\n\t<li><b>Mô đun uốn – XY (Bending Modulus – XY):</b> 2993 ± 182 MPa</li>\n\t<li><b>Độ bền uốn – XY (Bending Strength – XY):</b> 72 ± 5 MPa</li>\n\t<li><b>Độ bền va đập – XY (Impact Strength – XY):</b> 66.2 ± 3.9 kJ/m²</li>\n</ul>\n\n<p><b>Các đặc điểm chính</b></p>\n\n<ul>\n\t<li>Bề mặt hoàn thiện mịn và đẹp, dễ in</li>\n\t<li>Khả năng tương thích cao và thân thiện với người mới bắt đầu</li>\n\t<li>Lựa chọn màu sắc phong phú, sống động</li>\n\t<li>Có nguồn gốc thực vật và có khả năng phân hủy sinh học</li>\n</ul>",
+    "policy": [
+      "Đổi trả 7 ngày đối với lỗi từ nhà sản xuất",
+      "Freeship COD toàn quốc cho đơn hàng trên 2.000.000đ",
+      "Cam kết sản phẩm chính hãng 100%"
+    ],
+    "related": [
+      "/pla-r3d-nhua-cuon-in-3d-568.html"
+    ]
+  },
+  "/pla-r3d-nhua-cuon-in-3d-568.html": {
+    "kind": "detail",
+    "title": "PLA R3D Nhựa Cuộn In 3D",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Nhựa In 3D",
+        "href": "/nhua-in-3d-1330p.html"
+      },
+      {
+        "label": "Nhựa In 3D PLA",
+        "href": "/nhua-in-3d-pla-1348p.html"
+      },
+      {
+        "label": "PLA R3D Nhựa Cuộn In 3D",
+        "href": "/pla-r3d-nhua-cuon-in-3d-568.html"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Mã SP:",
+        "value": "SP0006"
+      }
+    ],
+    "summary": "",
+    "price": "165,000 đ",
+    "oldPrice": "0",
+    "discount": "0",
+    "gallery": [
+      "/images/pla-r3d-nhua-cuon-in-3d-1-5733j44.webp",
+      "/images/pla-r3d-nhua-cuon-in-3d-8-5738j44.webp",
+      "/images/pla-r3d-nhua-cuon-in-3d-13-5737j44.webp",
+      "/images/pla-r3d-nhua-cuon-in-3d-9-5736j44.webp",
+      "/images/pla-r3d-nhua-cuon-in-3d-11-5735j44.webp",
+      "/images/pla-r3d-nhua-cuon-in-3d-3-5734j44.webp",
+      "/images/pla-r3d-nhua-cuon-in-3d-2-5732j44.webp",
+      "/images/pla-r3d-nhua-cuon-in-3d-4-5731j44.webp",
+      "/images/pla-r3d-nhua-cuon-in-3d-5-5730j44.webp",
+      "/images/pla-r3d-nhua-cuon-in-3d-6-5729j44.webp",
+      "/images/pla-r3d-nhua-cuon-in-3d-7-5728j44.webp",
+      "/images/pla-r3d-nhua-cuon-in-3d-10-5727j44.webp",
+      "/images/pla-r3d-nhua-cuon-in-3d-12-5726j44.webp"
+    ],
+    "options": [
+      {
+        "label": "Chọn màu",
+        "values": [
+          {
+            "id": "297",
+            "label": "Màu Be mờ",
+            "image": "/images/pla-r3d-nhua-cuon-in-3d-13-5737j44.webp"
+          },
+          {
+            "id": "298",
+            "label": "Màu Cam mờ",
+            "image": "/images/pla-r3d-nhua-cuon-in-3d-12-5726j44.webp"
+          },
+          {
+            "id": "299",
+            "label": "Màu Da gỗ đàn hương mờ",
+            "image": "/images/pla-r3d-nhua-cuon-in-3d-9-5736j44.webp"
+          },
+          {
+            "id": "300",
+            "label": "Màu Đen mờ",
+            "image": "/images/pla-r3d-nhua-cuon-in-3d-10-5727j44.webp"
+          },
+          {
+            "id": "303",
+            "label": "Màu Hồng Barbie mờ",
+            "image": "/images/pla-r3d-nhua-cuon-in-3d-8-5738j44.webp"
+          },
+          {
+            "id": "305",
+            "label": "Màu Trắng mờ",
+            "image": "/images/pla-r3d-nhua-cuon-in-3d-3-5734j44.webp"
+          },
+          {
+            "id": "306",
+            "label": "Màu Trong suốt",
+            "image": "/images/pla-r3d-nhua-cuon-in-3d-6-5729j44.webp"
+          },
+          {
+            "id": "307",
+            "label": "Màu Vàng mờ",
+            "image": "/images/pla-r3d-nhua-cuon-in-3d-4-5731j44.webp"
+          },
+          {
+            "id": "310",
+            "label": "Màu Xanh hành lá mờ",
+            "image": "/images/pla-r3d-nhua-cuon-in-3d-1-5733j44.webp"
+          },
+          {
+            "id": "311",
+            "label": "Màu Xanh Sapphire mờ",
+            "image": "/images/pla-r3d-nhua-cuon-in-3d-2-5732j44.webp"
+          }
+        ]
+      },
+      {
+        "label": "Trọng lượng",
+        "values": [
+          {
+            "id": "295",
+            "label": "1KG",
+            "image": ""
+          },
+          {
+            "id": "296",
+            "label": "3KG",
+            "image": ""
+          }
+        ]
+      }
+    ],
+    "choices": [
+      {
+        "ids": [
+          "310",
+          "295"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-1-5733j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-1-5733j44.webp"
+        ],
+        "price": 165000,
+        "oldPrice": 0,
+        "default": true
+      },
+      {
+        "ids": [
+          "310",
+          "296"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-1-5733j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-1-5733j44.webp"
+        ],
+        "price": 480000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "295",
+          "311"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-2-5732j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-2-5732j44.webp"
+        ],
+        "price": 165000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "311",
+          "296"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-2-5732j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-2-5732j44.webp"
+        ],
+        "price": 480000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "296",
+          "298"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-12-5726j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-12-5726j44.webp"
+        ],
+        "price": 480000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "295",
+          "298"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-12-5726j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-12-5726j44.webp"
+        ],
+        "price": 165000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "295",
+          "307"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-4-5731j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-4-5731j44.webp"
+        ],
+        "price": 165000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "296",
+          "307"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-4-5731j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-4-5731j44.webp"
+        ],
+        "price": 480000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "296",
+          "300"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-10-5727j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-10-5727j44.webp"
+        ],
+        "price": 480000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "295",
+          "300"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-10-5727j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-10-5727j44.webp"
+        ],
+        "price": 165000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "295",
+          "306"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-6-5729j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-6-5729j44.webp"
+        ],
+        "price": 165000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "296",
+          "306"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-6-5729j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-6-5729j44.webp"
+        ],
+        "price": 480000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "296",
+          "305"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-3-5734j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-3-5734j44.webp"
+        ],
+        "price": 480000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "295",
+          "305"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-3-5734j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-3-5734j44.webp"
+        ],
+        "price": 165000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "295",
+          "299"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-9-5736j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-9-5736j44.webp"
+        ],
+        "price": 165000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "296",
+          "299"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-9-5736j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-9-5736j44.webp"
+        ],
+        "price": 480000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "296",
+          "303"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-8-5738j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-8-5738j44.webp"
+        ],
+        "price": 480000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "295",
+          "303"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-8-5738j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-8-5738j44.webp"
+        ],
+        "price": 165000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "296",
+          "297"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-13-5737j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-13-5737j44.webp"
+        ],
+        "price": 480000,
+        "oldPrice": 0,
+        "default": false
+      },
+      {
+        "ids": [
+          "295",
+          "297"
+        ],
+        "image": "/images/pla-r3d-nhua-cuon-in-3d-13-5737j44.webp",
+        "images": [
+          "/images/pla-r3d-nhua-cuon-in-3d-13-5737j44.webp"
+        ],
+        "price": 165000,
+        "oldPrice": 0,
+        "default": false
+      }
+    ],
+    "description": "<h3 class=\"article-body-title\">Mô tả chi tiết</h3>\n                    \n<h2 class=\"head-black\"><strong>Nhựa In 3D PLA R3D</strong></h2>\n\n<p><img src=\"/images/pla-r3d-nhua-cuon-in-3d-1-1-5744j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<h2 class=\"head-black\"><b>Liên kết lớp chắc chắn và Độ bền cao</b></h2>\n\n<p>Nhựa in 3D R3D PLA đảm bảo khả năng liên kết lớp tuyệt vời, tạo nên những mẫu in có độ cứng và khả năng đàn hồi vượt trội. Nhờ hệ vật liệu cải tiến, sản phẩm có thể ứng dụng rộng rãi trong nhiều lĩnh vực với giá cả hợp lý.</p>\n\n<h2 class=\"head-black\"><b>Kích thước chính xác và Độ chi tiết sắc nét</b></h2>\n\n<p>Dung sai nghiêm ngặt đảm bảo kích thước sợi nhựa R3D PLA luôn ổn định ở mức 1.75mm ± 0.02mm. Điều này giúp quá trình đùn nhựa diễn ra mượt mà, mang lại độ chính xác kích thước cao và độ phân giải bề mặt cực kỳ sắc nét cho mô hình, đáp ứng tốt các yêu cầu khắt khe về chi tiết.</p>\n\n<p><img src=\"/images/pla-r3d-nhua-cuon-in-3d-3-1-5741j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<p><img src=\"/images/pla-r3d-nhua-cuon-in-3d-4-1-5742j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<h2 class=\"head-black\"><b>Không rối và Cuộn dây gọn gàng</b></h2>\n\n<p>Quá trình quấn sợi của PLA R3D được thực hiện tỉ mỉ và kiểm soát chặt chẽ, đảm bảo sợi nhựa được sắp xếp ngay ngắn trên cuộn. Thiết kế này giúp ngăn ngừa hoàn toàn tình trạng chồng chéo hay rối dây trong suốt quá trình in, đồng thời loại bỏ các vấn đề như bọt khí hay co ngót, giúp tăng tỷ lệ in thành công.</p>\n\n<p><img src=\"/images/pla-r3d-nhua-cuon-in-3d-2-1-5743j44.webp\" loading=\"lazy\" alt=\"\"></p>\n\n<h2 class=\"head-black\"><b>Tương thích rộng rãi và Dễ sử dụng</b></h2>\n\n<p>PLA R3D là dòng nhựa tiêu chuẩn không đòi hỏi thiết kế máy đặc biệt, tương thích hoàn hảo với hầu hết các máy in 3D FDM trên thị trường. Sản phẩm cực kỳ dễ in với nhiệt độ đầu phun từ 180-210°C và có thể in tốt ngay cả trên các dòng máy không trang bị bàn nhiệt, giúp tối ưu hóa chi phí và thời gian vận hành.</p>\n\n<p><img src=\"/images/pla-r3d-nhua-cuon-in-3d-6-1-5739j44.webp\" loading=\"lazy\" alt=\"\"></p>\n<h3 class=\"article-body-title\">Thông số kỹ thuật</h3>\n                    <table class=\"table\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><b>Tiêu đề</b></td>\n\t\t\t<td><b>Nội dung chính</b></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Kích thước (Dimensions)</b></td>\n\t\t\t<td>• Đường kính sợi: <b>1,75 mm</b>\n\t\t\t<p>• Dung sai: <b>± 0,02 mm</b></p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Đặc tính Nhiệt (Thermal Features)</b></td>\n\t\t\t<td>• Nhiệt độ in: <b>190 – 220°C</b>\n\t\t\t<p>• Nhiệt độ bàn nhiệt: <b>40 – 60°C</b> (Hoặc không cần bàn nhiệt)</p>\n\n\t\t\t<p>• Nhiệt độ biến dạng nhiệt (HDT): <b>61,5°C</b></p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Đặc tính Vật lý (Physical Features)</b></td>\n\t\t\t<td>• Trọng lượng riêng (Density): <b>1,21 g/cm³</b>\n\t\t\t<p>• Chỉ số chảy (MFR): <b>6 – 8g/10 phút</b></p>\n\n\t\t\t<p>• Độ bền kéo (Mẫu in 100% Infill): <b>≥ 35 MPa</b></p>\n\n\t\t\t<p>• Độ bền kéo (Mẫu đúc áp lực): <b>≥ 60 MPa</b></p>\n\n\t\t\t<p>• Độ giãn dài khi đứt: <b>4,3% – 5,8%</b></p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Đóng gói (Packing)</b></td>\n\t\t\t<td>• Phương pháp: <b>Hút chân không + Túi chống ẩm</b>\n\t\t\t<p>• Trọng lượng tịnh: <b>1000g</b> (Tổng trọng lượng: 1350g)</p>\n\n\t\t\t<p>• Kích thước hộp màu: <b>21 × 21 × 6,5 cm</b></p>\n\n\t\t\t<p>• Chiều dài cuộn nhựa: <b>~ 340 m</b></p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><b>Bảo quản (Storage)</b></td>\n\t\t\t<td>• Điều kiện: Nơi khô ráo, kín khí, tránh ẩm.\n\t\t\t<p>• Lưu ý: Nên sử dụng cùng hộp sấy nhựa nếu môi trường có độ ẩm cao để tránh bọt khí khi in.</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>",
+    "policy": [
+      "Đổi trả 7 ngày đối với lỗi từ nhà sản xuất",
+      "Freeship COD toàn quốc cho đơn hàng trên 2.000.000đ",
+      "Cam kết sản phẩm chính hãng 100%"
+    ],
+    "related": [
+      "/pla-elegoo-nhua-cuon-in-3d-569.html"
+    ]
+  },
+  "/san-pham.html": {
+    "kind": "listing",
+    "title": "Sản phẩm",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      }
+    ],
+    "cards": [
+      "/may-khac-laser-elegoo-phecda-574.html",
+      "/nhua-in-3d-tpu-r3d-573.html",
+      "/may-quet-3d-revopoint-pop-3-572.html",
+      "/may-quet-3d-revopoint-range-571.html",
+      "/nhua-in-3d-abs-r3d-570.html",
+      "/pla-elegoo-nhua-cuon-in-3d-569.html",
+      "/pla-r3d-nhua-cuon-in-3d-568.html",
+      "/bambu-lab-petg-translucent-nhua-cuon-in-3d-567.html",
+      "/may-in-3d-resin-elegoo-mars-5-ultra-9k-lcd-153-77-165mm-566.html",
+      "/may-in-resin-anycubic-photon-p1-max-565.html",
+      "/may-in-3d-flashforge-creator-5-pro-564.html",
+      "/may-in-3d-flashforge-creator-5-563.html",
+      "/may-in-3d-nhieu-mau-bambu-lab-a2l-ban-quoc-te-562.html"
+    ]
+  },
+  "/tracking-3d-scanner-1358p.html": {
+    "kind": "listing",
+    "title": "Tracking 3D Scanner",
+    "breadcrumbs": [
+      {
+        "label": "Trang chủ",
+        "href": "/"
+      },
+      {
+        "label": "Sản phẩm",
+        "href": "/san-pham.html"
+      },
+      {
+        "label": "Máy quét 3D",
+        "href": "/may-quet-3d-1331p.html"
+      },
+      {
+        "label": "Tracking 3D Scanner",
+        "href": "/tracking-3d-scanner-1358p.html"
+      }
+    ],
+    "cards": []
+  }
+}

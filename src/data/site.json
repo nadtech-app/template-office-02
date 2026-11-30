@@ -1,0 +1,281 @@
+{
+  "title": "BuffMarker3D",
+  "logo": "/images/logo-5598j44.webp",
+  "favicon": "/images/favicon-5599j44-1.webp",
+  "nav": [
+    {
+      "title": "Trang chủ",
+      "href": "/"
+    },
+    {
+      "title": "Giới thiệu",
+      "href": "/gioi-thieu-1318c.html"
+    },
+    {
+      "title": "Sản phẩm",
+      "href": "/san-pham.html",
+      "children": [
+        {
+          "title": "Máy in 3D",
+          "href": "/may-in-3d-1329p.html",
+          "children": [
+            {
+              "title": "Máy In 3D FDM",
+              "href": "/may-in-3d-fdm-1341p.html"
+            },
+            {
+              "title": "Máy In 3D Resin",
+              "href": "/may-in-3d-resin-1342p.html"
+            },
+            {
+              "title": "Máy In 3D Công Nghiệp",
+              "href": "/may-in-3d-cong-nghiep-1343p.html"
+            },
+            {
+              "title": "Máy In 3D SLS",
+              "href": "/may-in-3d-sls-1344p.html"
+            },
+            {
+              "title": "Máy sấy nhựa FDM",
+              "href": "/may-say-nhua-fdm-1345p.html"
+            },
+            {
+              "title": "Máy Rửa Sấy UV",
+              "href": "/may-rua-say-uv-1346p.html"
+            }
+          ]
+        },
+        {
+          "title": "Nhựa In 3D",
+          "href": "/nhua-in-3d-1330p.html",
+          "children": [
+            {
+              "title": "Nhựa In 3D Resin LCD-DLP",
+              "href": "/nhua-in-3d-resin-lcd-dlp-1347p.html"
+            },
+            {
+              "title": "Nhựa In 3D PLA",
+              "href": "/nhua-in-3d-pla-1348p.html"
+            },
+            {
+              "title": "Nhựa In 3D PETG",
+              "href": "/nhua-in-3d-petg-1349p.html"
+            },
+            {
+              "title": "Nhựa In 3D ABS/ASA",
+              "href": "/nhua-in-3d-abs-asa-1350p.html"
+            },
+            {
+              "title": "Nhựa In 3D TPU",
+              "href": "/nhua-in-3d-tpu-1351p.html"
+            },
+            {
+              "title": "Nhựa In 3D PC",
+              "href": "/nhua-in-3d-pc-1352p.html"
+            },
+            {
+              "title": "Nhựa In 3D PA/PET",
+              "href": "/nhua-in-3d-pa-pet-1353p.html"
+            },
+            {
+              "title": "Nhựa In 3D PPS",
+              "href": "/nhua-in-3d-pps-1354p.html"
+            },
+            {
+              "title": "Nhựa In 3D SUPPORT",
+              "href": "/nhua-in-3d-support-1355p.html"
+            }
+          ]
+        },
+        {
+          "title": "Máy quét 3D",
+          "href": "/may-quet-3d-1331p.html",
+          "children": [
+            {
+              "title": "Máy Quét 3D Công Nghiệp",
+              "href": "/may-quet-3d-cong-nghiep-1356p.html"
+            },
+            {
+              "title": "Máy Quét 3D Giá Rẻ",
+              "href": "/may-quet-3d-gia-re-1357p.html"
+            },
+            {
+              "title": "Tracking 3D Scanner",
+              "href": "/tracking-3d-scanner-1358p.html"
+            },
+            {
+              "title": "Hệ Thống Quét 3D Tự Động",
+              "href": "/he-thong-quet-3d-tu-dong-1359p.html"
+            },
+            {
+              "title": "Phụ Kiện Máy Quét 3D",
+              "href": "/phu-kien-may-quet-3d-1360p.html"
+            },
+            {
+              "title": "Phần Mềm Quét 3d",
+              "href": "/phan-mem-quet-3d-1361p.html"
+            }
+          ]
+        },
+        {
+          "title": "Phụ Kiện Máy In 3D",
+          "href": "/phu-kien-may-in-3d-1332p.html",
+          "children": [
+            {
+              "title": "Bộ Dụng Cụ",
+              "href": "/bo-dung-cu-1362p.html"
+            },
+            {
+              "title": "Đầu In 3D",
+              "href": "/dau-in-3d-1363p.html"
+            },
+            {
+              "title": "Nâng Cấp Điện Từ",
+              "href": "/nang-cap-dien-tu-1364p.html"
+            },
+            {
+              "title": "Nâng Cấp Độ Đùn",
+              "href": "/nang-cap-do-dun-1365p.html"
+            },
+            {
+              "title": "Fep, Nfep=PFA , ACF",
+              "href": "/fep-nfep-pfa-acf-1366p.html"
+            },
+            {
+              "title": "Màn Hình LCD",
+              "href": "/man-hinh-lcd-1367p.html"
+            }
+          ]
+        },
+        {
+          "title": "Máy Cắt CNC",
+          "href": "/may-cat-cnc-1333p.html"
+        },
+        {
+          "title": "Máy Cắt Laser",
+          "href": "/may-cat-laser-1334p.html"
+        },
+        {
+          "title": "Máy khắc Laser",
+          "href": "/may-khac-laser-1335p.html"
+        },
+        {
+          "title": "Máy Hàn",
+          "href": "/may-han-1336p.html"
+        },
+        {
+          "title": "Phụ Kiện Máy Khắc Cắt Laser",
+          "href": "/phu-kien-may-khac-cat-laser-1337p.html"
+        },
+        {
+          "title": "Máy in DTF",
+          "href": "/may-in-dtf-1338p.html"
+        },
+        {
+          "title": "Máy In UV",
+          "href": "/may-in-uv-1339p.html"
+        },
+        {
+          "title": "Dụng Cụ DIY",
+          "href": "/dung-cu-diy-1340p.html"
+        }
+      ]
+    },
+    {
+      "title": "Dịch vụ",
+      "href": "/",
+      "children": [
+        {
+          "title": "Dịch vụ in 3D",
+          "href": "/dich-vu-in-3d-1323c.html"
+        },
+        {
+          "title": "Dịch vụ scan 3D",
+          "href": "/dich-vu-scan-3d-1324c.html"
+        },
+        {
+          "title": "Dịch vụ thiết kế ngược",
+          "href": "/dich-vu-thiet-ke-nguoc-1325c.html"
+        },
+        {
+          "title": "Dịch vụ thiết kế kiểu dáng",
+          "href": "/dich-vu-thiet-ke-kieu-dang-1326c.html"
+        },
+        {
+          "title": "Dịch vụ thiết kế sản phẩm 3D",
+          "href": "/dich-vu-thiet-ke-san-pham-3d-1327c.html"
+        },
+        {
+          "title": "Dịch vụ 3D kiểm tra 2D & 3D",
+          "href": "/dich-vu-3d-kiem-tra-2d-3d-1328c.html"
+        }
+      ]
+    },
+    {
+      "title": "Tin tức",
+      "href": "/tin-tuc.html"
+    },
+    {
+      "title": "Liên hệ",
+      "href": "/lien-he.html"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Freeship cho đơn hàng 2tr",
+      "description": "Giao hàng nhanh chóng, đóng gói cẩn thận"
+    },
+    {
+      "title": "Cam kết chính hãng 100%",
+      "description": "Cam kết 100% chính hãng, nguồn gốc rõ ràng"
+    },
+    {
+      "title": "7 ngày đổi/trả lỗi từ NSX",
+      "description": "Hoàn tiền trong 7 ngày nếu có lỗi từ nhà sản xuất"
+    },
+    {
+      "title": "Bảo hành uy tín",
+      "description": "Chính sách bảo hành rõ ràng, hỗ trợ tận tâm"
+    }
+  ],
+  "footerDescription": "BuffGreen phân phối các dòng máy hủy tài liệu công nghiệp giá tốt và bền bỉ nhất hiện nay.",
+  "footerGroups": [
+    {
+      "title": "Về chúng tôi",
+      "links": [
+        "Giới thiệu",
+        "Liên hệ",
+        "Điều khoản sử dụng",
+        "Chính sách bảo mật"
+      ]
+    },
+    {
+      "title": "Hỗ trợ",
+      "links": [
+        "Hướng dẫn mua hàng",
+        "Hướng dẫn thanh toán",
+        "Hướng dẫn giao hàng",
+        "Hướng dẫn đổi trả"
+      ]
+    }
+  ],
+  "consultation": {
+    "title": "Tư vấn dịch vụ",
+    "name": "Họ và tên (*)",
+    "phone": "Số điện thoại (*)",
+    "message": "Nội dung tư vấn",
+    "submit": "Đăng ký ngay"
+  },
+  "contact": {
+    "email": "nad.duyna@gmail.com",
+    "phone": "0859571638",
+    "phoneDisplay": "0859.571.638",
+    "zalo": "https://zalo.me/0859571638",
+    "facebook": "https://www.facebook.com/Saccapabha",
+    "map": "https://www.google.com/maps/search/?api=1&query=10.8760099%2C106.6060001"
+  },
+  "credit": {
+    "title": "Design & development by NAD",
+    "href": "https://nadtech.app/"
+  }
+}

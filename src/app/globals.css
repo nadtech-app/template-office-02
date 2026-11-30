@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "../components/sites/buffmaker3d/shared.css";
+
+:root {
+  --bm-green: #80c000;
+  --bm-border: #dcdee3;
+  --bm-muted: #f3f3f5;
+  --bm-red: #bf2032;
+  --green: #80c000;
+  scroll-padding-top: 90px;
+}
+
+@theme inline {
+  --font-sans: "Be Vietnam Pro", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #080808;
+  font-family: "Be Vietnam Pro", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+:focus-visible { outline: 2px solid #508000; outline-offset: 2px; }
+
+@media (max-width: 991px) {
+  :root { scroll-padding-top: 60px; }
+  body { padding-bottom: 50px; }
+}
